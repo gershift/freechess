@@ -1,0 +1,12 @@
+skills/
+node_modules/
+.zcode-site/
+out/
+tool-results/
+upload/
+download/
+*.tsbuildinfo
+.next/
+.env*
+.DS_Store
+.zcode-site.json

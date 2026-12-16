@@ -1,0 +1,5507 @@
+[
+  {
+    "id": "0Gtna",
+    "fen": "4rrk1/ppb3pp/2pq1p2/5NB1/3p4/7P/PP1Q1PP1/R4R1K b - - 0 23",
+    "setupFen": "4rrk1/ppb3pp/2pq1p2/5bB1/3p4/6NP/PP1Q1PP1/R4R1K w - - 0 23",
+    "setupMove": "g3f5",
+    "solution": [
+      "d6h2"
+    ],
+    "solutionSan": [
+      "Qh2#"
+    ],
+    "themes": [
+      "Jaque mate",
+      "Mate en 1",
+      "Medio juego",
+      "Una jugada"
+    ],
+    "themesRaw": [
+      "mate",
+      "mateIn1",
+      "middlegame",
+      "oneMove"
+    ],
+    "rating": 622,
+    "popularity": 94,
+    "sourceUrl": "https://lichess.org/game/lHf1JqAR#45",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "d6h2",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0JVxO",
+    "fen": "8/5R2/R7/5npk/8/5P2/P1r1r2P/5K2 w - - 4 35",
+    "setupFen": "8/5R2/R6k/5np1/8/5P2/P1r1r2P/5K2 b - - 3 34",
+    "setupMove": "h6h5",
+    "solution": [
+      "f7h7",
+      "f5h6",
+      "a6h6"
+    ],
+    "solutionSan": [
+      "Rh7+",
+      "Nh6",
+      "Raxh6#"
+    ],
+    "themes": [
+      "Final",
+      "Jaque mate",
+      "Mate en 2",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "endgame",
+      "mate",
+      "mateIn2",
+      "short"
+    ],
+    "rating": 686,
+    "popularity": 93,
+    "sourceUrl": "https://lichess.org/game/Aaj6h0Xl/black#68",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f7h7",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0ISe9",
+    "fen": "1r1r4/p1k3bp/B3p1pn/1nN5/4PP2/2P5/PP4PP/RKBb2NR b - - 6 17",
+    "setupFen": "1r1r4/p1k3bp/B3p1pn/1nN5/4PP2/2P5/PPK3PP/R1Bb2NR w - - 5 17",
+    "setupMove": "c2b1",
+    "solution": [
+      "b5a3"
+    ],
+    "solutionSan": [
+      "Na3#"
+    ],
+    "themes": [
+      "Jaque mate",
+      "Mate en 1",
+      "Medio juego",
+      "Una jugada",
+      "Clavada"
+    ],
+    "themesRaw": [
+      "mate",
+      "mateIn1",
+      "middlegame",
+      "oneMove",
+      "pin"
+    ],
+    "rating": 771,
+    "popularity": 95,
+    "sourceUrl": "https://lichess.org/game/8hEmXLdq#33",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "Modern_Defense",
+      "Modern_Defense_Pseudo-Austrian_Attack"
+    ],
+    "bestUci": "b5c3",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0cYtO",
+    "fen": "5rk1/6pp/3p1q2/7R/2P1Q3/1p1P4/5PPP/1R4K1 b - - 3 29",
+    "setupFen": "5rk1/6pp/3p1q2/7R/2P1Q3/1p1P4/5PPP/5RK1 w - - 2 29",
+    "setupMove": "f1b1",
+    "solution": [
+      "f6f2",
+      "g1h1",
+      "f2f1",
+      "b1f1",
+      "f8f1"
+    ],
+    "solutionSan": [
+      "Qxf2+",
+      "Kh1",
+      "Qf1+",
+      "Rxf1",
+      "Rxf1#"
+    ],
+    "themes": [
+      "Mate del pasillo",
+      "Final",
+      "Línea larga",
+      "Jaque mate",
+      "Mate en 3",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "backRankMate",
+      "endgame",
+      "long",
+      "mate",
+      "mateIn3",
+      "sacrifice"
+    ],
+    "rating": 812,
+    "popularity": 96,
+    "sourceUrl": "https://lichess.org/game/sU7BWGP9#57",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f6f2",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0a7lT",
+    "fen": "rr4k1/pR3ppp/4p3/P2p4/2nP4/2P2Q2/2q2PPP/R4NK1 w - - 3 23",
+    "setupFen": "r4rk1/pR3ppp/4p3/P2p4/2nP4/2P2Q2/2q2PPP/R4NK1 b - - 2 22",
+    "setupMove": "f8b8",
+    "solution": [
+      "f3f7",
+      "g8h8",
+      "f7g7"
+    ],
+    "solutionSan": [
+      "Qxf7+",
+      "Kh8",
+      "Qxg7#"
+    ],
+    "themes": [
+      "Ataque al flanco de rey",
+      "Jaque mate",
+      "Mate en 2",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "kingsideAttack",
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "short"
+    ],
+    "rating": 890,
+    "popularity": 96,
+    "sourceUrl": "https://lichess.org/game/FGWhzvHl/black#44",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f3f7",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0VFrS",
+    "fen": "4rk2/ppp4p/3n1p2/2NKb3/4P3/1P6/P5PP/4R2R b - - 6 27",
+    "setupFen": "4rk2/ppp4p/3nKp2/2N1b3/4P3/1P6/P5PP/4R2R w - - 5 27",
+    "setupMove": "e6d5",
+    "solution": [
+      "c7c6"
+    ],
+    "solutionSan": [
+      "c6#"
+    ],
+    "themes": [
+      "Final",
+      "Partida de maestros",
+      "Jaque mate",
+      "Mate en 1",
+      "Una jugada"
+    ],
+    "themesRaw": [
+      "endgame",
+      "master",
+      "mate",
+      "mateIn1",
+      "oneMove"
+    ],
+    "rating": 915,
+    "popularity": 98,
+    "sourceUrl": "https://lichess.org/game/hhnXrugT#53",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "c7c6",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "05QJG",
+    "fen": "8/1b5P/4N1K1/8/2pp4/2k3P1/8/8 b - - 0 62",
+    "setupFen": "8/1b6/4N1KP/8/2pp4/2k3P1/8/8 w - - 0 62",
+    "setupMove": "h6h7",
+    "solution": [
+      "b7e4",
+      "g6h5",
+      "e4h7"
+    ],
+    "solutionSan": [
+      "Be4+",
+      "Kh5",
+      "Bxh7"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Desviación",
+      "Final",
+      "Línea corta",
+      "Ensartada"
+    ],
+    "themesRaw": [
+      "crushing",
+      "deflection",
+      "endgame",
+      "short",
+      "skewer"
+    ],
+    "rating": 943,
+    "popularity": 96,
+    "sourceUrl": "https://lichess.org/game/8ch0VZUn#123",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b7e4",
+    "bestEval": 450,
+    "altEval": 450,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0QKEg",
+    "fen": "2rr2k1/6p1/pq2p2p/1p3p2/1P1Nb3/P2RP3/1Q3PPP/3R2K1 w - - 0 26",
+    "setupFen": "2rr2k1/6p1/pq2p2p/1p1b1p2/1P1NB3/P2RP3/1Q3PPP/3R2K1 b - - 0 25",
+    "setupMove": "d5e4",
+    "solution": [
+      "d4e6",
+      "b6e6",
+      "d3d8",
+      "c8d8",
+      "d1d8"
+    ],
+    "solutionSan": [
+      "Nxe6",
+      "Qxe6",
+      "Rxd8+",
+      "Rxd8",
+      "Rxd8+"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Desviación",
+      "Ataque descubierto",
+      "Ataque al flanco de rey",
+      "Línea larga",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "crushing",
+      "deflection",
+      "discoveredAttack",
+      "kingsideAttack",
+      "long",
+      "middlegame"
+    ],
+    "rating": 954,
+    "popularity": 93,
+    "sourceUrl": "https://lichess.org/game/s7iupJ11/black#50",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "d4e6",
+    "bestEval": 308,
+    "altEval": 310,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0fMo8",
+    "fen": "2r5/k3np2/pp2p3/3bP1P1/3qpP2/1R6/2P1Q3/1K3B2 w - - 0 39",
+    "setupFen": "2r5/k3np2/pp2p3/3bP1P1/1q1NpP2/1R6/2P1Q3/1K3B2 b - - 1 38",
+    "setupMove": "b4d4",
+    "solution": [
+      "e2a6",
+      "a7b8",
+      "b3b6",
+      "d4b6",
+      "a6b6"
+    ],
+    "solutionSan": [
+      "Qxa6+",
+      "Kb8",
+      "Rxb6+",
+      "Qxb6+",
+      "Qxb6+"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Desviación",
+      "Línea larga",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "crushing",
+      "deflection",
+      "long",
+      "middlegame"
+    ],
+    "rating": 1004,
+    "popularity": 93,
+    "sourceUrl": "https://lichess.org/game/Kl5nKPWD/black#76",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e2a6",
+    "bestEval": 520,
+    "altEval": 439,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0o9KY",
+    "fen": "rn2q3/ppp3kn/3p4/3Pp3/2Pr2pP/3Q2N1/PP6/2KR2NR w - - 1 21",
+    "setupFen": "rn2q3/ppp3kn/3p4/3Pp3/2P2rpP/3Q2N1/PP6/2KR2NR b - - 0 20",
+    "setupMove": "f4d4",
+    "solution": [
+      "g3f5",
+      "g7g8",
+      "f5d4"
+    ],
+    "solutionSan": [
+      "Nf5+",
+      "Kg8",
+      "Nxd4"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Horquilla",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "fork",
+      "middlegame",
+      "short"
+    ],
+    "rating": 1043,
+    "popularity": 93,
+    "sourceUrl": "https://lichess.org/game/KgYohdzT/black#40",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g3f5",
+    "bestEval": 447,
+    "altEval": 499,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0NVeA",
+    "fen": "r1b2rk1/ppp3pp/2n2q2/2bp4/6n1/2P2N2/PP2BPPP/R1BQRNK1 w - - 4 14",
+    "setupFen": "r1b2rk1/ppp3pp/2nb1q2/3p4/6n1/2P2N2/PP2BPPP/R1BQRNK1 b - - 3 13",
+    "setupMove": "d6c5",
+    "solution": [
+      "d1d5",
+      "c8e6",
+      "d5c5"
+    ],
+    "solutionSan": [
+      "Qxd5+",
+      "Be6",
+      "Qxc5"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Horquilla",
+      "Partida de maestros",
+      "Apertura",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "fork",
+      "master",
+      "opening",
+      "short"
+    ],
+    "rating": 1121,
+    "popularity": 95,
+    "sourceUrl": "https://lichess.org/game/p6Uuq9ie/black#26",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "French_Defense",
+      "French_Defense_Tarrasch_Variation"
+    ],
+    "bestUci": "d1d5",
+    "bestEval": 666,
+    "altEval": 605,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0LRNd",
+    "fen": "8/1bp5/1p2k1pp/1P2pp2/2PqP3/5BPP/4QPK1/8 w - - 0 40",
+    "setupFen": "8/1bp2p2/1p2k1pp/1P2p3/2PqP3/5BPP/4QPK1/8 b - - 4 39",
+    "setupMove": "f7f5",
+    "solution": [
+      "e4f5",
+      "g6f5",
+      "f3b7"
+    ],
+    "solutionSan": [
+      "exf5+",
+      "gxf5",
+      "Bxb7"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Ataque descubierto",
+      "Final",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "discoveredAttack",
+      "endgame",
+      "short"
+    ],
+    "rating": 1134,
+    "popularity": 95,
+    "sourceUrl": "https://lichess.org/game/kaxWEPn4/black#78",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e4f5",
+    "bestEval": 499,
+    "altEval": 483,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0lHpG",
+    "fen": "2r2rk1/1b2bppp/pp2p3/2p1P3/3RpB2/2P1P3/PPB2P1P/5RK1 w - - 0 18",
+    "setupFen": "2r2rk1/1bp1bppp/pp2p3/4P3/3RpB2/2P1P3/PPB2P1P/5RK1 b - - 5 17",
+    "setupMove": "c7c5",
+    "solution": [
+      "d4d7",
+      "b7c6",
+      "d7e7"
+    ],
+    "solutionSan": [
+      "Rd7",
+      "Bc6",
+      "Rxe7"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Horquilla",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "fork",
+      "middlegame",
+      "short"
+    ],
+    "rating": 1158,
+    "popularity": 95,
+    "sourceUrl": "https://lichess.org/game/JzvlRL2B/black#34",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "Queens_Pawn_Game",
+      "Queens_Pawn_Game_Accelerated_London_System"
+    ],
+    "bestUci": "d4d7",
+    "bestEval": 345,
+    "altEval": 345,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "10HNJ",
+    "fen": "8/8/7N/8/1p6/1k5P/6P1/2K5 b - - 4 57",
+    "setupFen": "8/8/7N/8/1p6/1k5P/3K2P1/8 w - - 3 57",
+    "setupMove": "d2c1",
+    "solution": [
+      "b3a2",
+      "c1d2",
+      "b4b3",
+      "h6f5",
+      "b3b2"
+    ],
+    "solutionSan": [
+      "Ka2",
+      "Kd2",
+      "b3",
+      "Nf5",
+      "b2"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Ventaja",
+      "Final",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "advantage",
+      "endgame",
+      "knightEndgame",
+      "long"
+    ],
+    "rating": 1244,
+    "popularity": 95,
+    "sourceUrl": "https://lichess.org/game/LnX580U4#113",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b3a2",
+    "bestEval": 134,
+    "altEval": 390,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "alternativa"
+  },
+  {
+    "id": "0ntFY",
+    "fen": "6k1/2Q5/2B5/4K3/3pp1q1/8/8/8 b - - 3 56",
+    "setupFen": "6k1/2Q5/2B1K3/8/3pp1q1/8/8/8 w - - 2 56",
+    "setupMove": "e6e5",
+    "solution": [
+      "g4g3",
+      "e5f6",
+      "g3c7"
+    ],
+    "solutionSan": [
+      "Qg3+",
+      "Kf6",
+      "Qxc7"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Línea corta",
+      "Ensartada"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "short",
+      "skewer"
+    ],
+    "rating": 1251,
+    "popularity": 93,
+    "sourceUrl": "https://lichess.org/game/JtPUI02n#111",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g4g3",
+    "bestEval": 571,
+    "altEval": 556,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0CWTj",
+    "fen": "3Rr2k/6pp/p1q3r1/5p2/1Q2bR2/P3P3/6PP/6K1 w - - 2 35",
+    "setupFen": "3R3k/6pp/p1q3r1/4rp2/1Q2bR2/P3P3/6PP/6K1 b - - 1 34",
+    "setupMove": "e5e8",
+    "solution": [
+      "b4f8",
+      "e8f8",
+      "d8f8"
+    ],
+    "solutionSan": [
+      "Qf8+",
+      "Rxf8",
+      "Rxf8#"
+    ],
+    "themes": [
+      "Mate del pasillo",
+      "Jaque mate",
+      "Mate en 2",
+      "Medio juego",
+      "Sacrificio",
+      "Línea corta",
+      "Ataque de rayos X"
+    ],
+    "themesRaw": [
+      "backRankMate",
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "sacrifice",
+      "short",
+      "xRayAttack"
+    ],
+    "rating": 1258,
+    "popularity": 96,
+    "sourceUrl": "https://lichess.org/game/zudWeX8Q/black#68",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b4f8",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0kYfE",
+    "fen": "3r1r1k/p3q3/5n1Q/2pp2p1/8/P1P1nBP1/7P/1RBR2K1 b - - 0 25",
+    "setupFen": "3r1r1k/p3q3/5nQp/2pp2p1/8/P1P1nBP1/7P/1RBR2K1 w - - 2 25",
+    "setupMove": "g6h6",
+    "solution": [
+      "f6h7",
+      "b1b7",
+      "e7b7"
+    ],
+    "solutionSan": [
+      "Nh7",
+      "Rb7",
+      "Qxb7"
+    ],
+    "themes": [
+      "Ventaja",
+      "Defensa",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "advantage",
+      "defensiveMove",
+      "middlegame",
+      "short"
+    ],
+    "rating": 1332,
+    "popularity": 94,
+    "sourceUrl": "https://lichess.org/game/cavUoJcs#49",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f6h7",
+    "bestEval": 352,
+    "altEval": 316,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0UuR1",
+    "fen": "8/2p2pk1/1p1b2q1/p2P3p/P3r2P/1P2NQP1/7K/5R2 w - - 4 40",
+    "setupFen": "8/2p2pk1/1p4q1/p2P3p/Pb2r2P/1P2NQP1/7K/5R2 b - - 3 39",
+    "setupMove": "b4d6",
+    "solution": [
+      "e3f5",
+      "g7f8",
+      "f3e4"
+    ],
+    "solutionSan": [
+      "Nf5+",
+      "Kf8",
+      "Qxe4"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Interferencia",
+      "Partida de maestros",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "interference",
+      "master",
+      "short"
+    ],
+    "rating": 1390,
+    "popularity": 95,
+    "sourceUrl": "https://lichess.org/game/EopPvWcW/black#78",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e3f5",
+    "bestEval": 568,
+    "altEval": 588,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0nT4d",
+    "fen": "r5k1/pq2p2p/1p4p1/6B1/4Q3/6P1/PPP2r1P/R3R2K b - - 0 22",
+    "setupFen": "r5k1/pq2p2p/1p4p1/6B1/3Qn3/6P1/PPP2r1P/R3R2K w - - 0 22",
+    "setupMove": "d4e4",
+    "solution": [
+      "f2f1",
+      "h1g2",
+      "b7e4",
+      "e1e4",
+      "f1a1"
+    ],
+    "solutionSan": [
+      "Rf1+",
+      "Kg2",
+      "Qxe4+",
+      "Rxe4",
+      "Rxa1"
+    ],
+    "themes": [
+      "Ventaja",
+      "Jugada intermedia",
+      "Línea larga",
+      "Partida de maestros",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "advantage",
+      "intermezzo",
+      "long",
+      "master",
+      "middlegame"
+    ],
+    "rating": 1459,
+    "popularity": 92,
+    "sourceUrl": "https://lichess.org/game/nElAuMYo#43",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f2f1",
+    "bestEval": 285,
+    "altEval": 285,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "05nKb",
+    "fen": "r3r2k/6pp/p1n2p2/1pp2b2/5P2/1BP2N1P/PP3PP1/3R1K1R b - - 1 18",
+    "setupFen": "r3r2k/6pp/p1n2p2/1pp2b2/2B2P2/2P2N1P/PP3PP1/3R1K1R w - - 0 18",
+    "setupMove": "c4b3",
+    "solution": [
+      "c5c4",
+      "b3c4",
+      "b5c4"
+    ],
+    "solutionSan": [
+      "c4",
+      "Bxc4",
+      "bxc4"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Partida de maestros",
+      "Medio juego",
+      "Línea corta",
+      "Pieza atrapada"
+    ],
+    "themesRaw": [
+      "crushing",
+      "master",
+      "middlegame",
+      "short",
+      "trappedPiece"
+    ],
+    "rating": 1488,
+    "popularity": 92,
+    "sourceUrl": "https://lichess.org/game/lZZDPNUo#35",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "Englund_Gambit",
+      "Englund_Gambit_Other_variations"
+    ],
+    "bestUci": "c5c4",
+    "bestEval": 425,
+    "altEval": 425,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0krmT",
+    "fen": "r4rk1/1pp3pp/3p1q2/p2Ppn2/2P1B3/4B1Pb/PP3P1P/R2QR1K1 w - - 5 20",
+    "setupFen": "r4rk1/1pp3pp/3p1q2/p2Pp3/2PnB3/4B1Pb/PP3P1P/R2QR1K1 b - - 4 19",
+    "setupMove": "d4f5",
+    "solution": [
+      "d1h5",
+      "g7g6",
+      "h5h3"
+    ],
+    "solutionSan": [
+      "Qh5",
+      "g6",
+      "Qxh3"
+    ],
+    "themes": [
+      "Ventaja",
+      "Partida de maestros",
+      "Medio juego",
+      "Línea corta",
+      "Pieza atrapada"
+    ],
+    "themesRaw": [
+      "advantage",
+      "master",
+      "middlegame",
+      "short",
+      "trappedPiece"
+    ],
+    "rating": 1539,
+    "popularity": 94,
+    "sourceUrl": "https://lichess.org/game/Ip4h8fki/black#38",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "Nimzo-Indian_Defense",
+      "Nimzo-Indian_Defense_Classical_Variation"
+    ],
+    "bestUci": "d1h5",
+    "bestEval": 372,
+    "altEval": 358,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0bdOn",
+    "fen": "r4rk1/ppp2pp1/5q2/3pRPn1/8/1BPPQ3/PP3P2/4R1K1 b - - 3 23",
+    "setupFen": "r4rk1/ppp2pp1/5q2/3pRPn1/8/1BPPQ3/PP3P2/R5K1 w - - 2 23",
+    "setupMove": "a1e1",
+    "solution": [
+      "f6e5",
+      "e3e5",
+      "g5f3",
+      "g1g2",
+      "f3e5"
+    ],
+    "solutionSan": [
+      "Qxe5",
+      "Qxe5",
+      "Nf3+",
+      "Kg2",
+      "Nxe5"
+    ],
+    "themes": [
+      "Ventaja",
+      "Atracción",
+      "Horquilla",
+      "Línea larga",
+      "Medio juego",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "advantage",
+      "attraction",
+      "fork",
+      "long",
+      "middlegame",
+      "sacrifice"
+    ],
+    "rating": 1576,
+    "popularity": 95,
+    "sourceUrl": "https://lichess.org/game/JbpSTTvZ#45",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f6e5",
+    "bestEval": 413,
+    "altEval": 411,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "08zzU",
+    "fen": "8/8/pp6/2k5/P1P5/2K5/8/8 b - - 1 43",
+    "setupFen": "8/8/pp6/2k5/P1P5/1K6/8/8 w - - 0 43",
+    "setupMove": "b3c3",
+    "solution": [
+      "a6a5",
+      "c3b3",
+      "c5d4"
+    ],
+    "solutionSan": [
+      "a5",
+      "Kb3",
+      "Kd4"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Jugada tranquila",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "pawnEndgame",
+      "quietMove",
+      "short",
+      "zugzwang"
+    ],
+    "rating": 1579,
+    "popularity": 94,
+    "sourceUrl": "https://lichess.org/game/1UJiEHF9#85",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "a6a5",
+    "bestEval": 562,
+    "altEval": 589,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0SNbi",
+    "fen": "7k/3RR3/p6r/1pb1P3/4K1P1/8/5rP1/8 w - - 7 42",
+    "setupFen": "7k/3RR3/p6r/1p2P3/4K1P1/4b3/5rP1/8 b - - 6 41",
+    "setupMove": "e3c5",
+    "solution": [
+      "d7d8",
+      "f2f8",
+      "d8f8"
+    ],
+    "solutionSan": [
+      "Rd8+",
+      "Rf8",
+      "Rxf8#"
+    ],
+    "themes": [
+      "Final",
+      "Jaque mate",
+      "Mate en 2",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "endgame",
+      "mate",
+      "mateIn2",
+      "short"
+    ],
+    "rating": 1615,
+    "popularity": 93,
+    "sourceUrl": "https://lichess.org/game/X2KbkWSq/black#82",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "d7d8",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "02nli",
+    "fen": "r2q2rk/pp1n2np/2p5/3pPp2/3P1Q1N/8/PPP2PPP/R4RK1 w - f6 0 19",
+    "setupFen": "r2q2rk/pp1n1pnp/2p5/3pP3/3P1Q1N/8/PPP2PPP/R4RK1 b - - 2 18",
+    "setupMove": "f7f5",
+    "solution": [
+      "h4g6",
+      "h7g6",
+      "f4h6"
+    ],
+    "solutionSan": [
+      "Ng6+",
+      "hxg6",
+      "Qh6#"
+    ],
+    "themes": [
+      "Ataque al flanco de rey",
+      "Jaque mate",
+      "Mate en 2",
+      "Medio juego",
+      "Sacrificio",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "kingsideAttack",
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "sacrifice",
+      "short"
+    ],
+    "rating": 1626,
+    "popularity": 96,
+    "sourceUrl": "https://lichess.org/game/sSP76jaR/black#36",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "Caro-Kann_Defense",
+      "Caro-Kann_Defense_Advance_Variation"
+    ],
+    "bestUci": "h4g6",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "08DLo",
+    "fen": "4k3/2q3p1/7p/3QP1bP/1p6/pP6/Pr2N3/K4R2 b - - 0 37",
+    "setupFen": "4k3/2q3p1/7p/3pP1bP/1p6/pP1Q4/Pr2N3/K4R2 w - - 0 37",
+    "setupMove": "d3d5",
+    "solution": [
+      "b2a2",
+      "a1a2",
+      "c7c2",
+      "a2a1",
+      "c2b2"
+    ],
+    "solutionSan": [
+      "Rxa2+",
+      "Kxa2",
+      "Qc2+",
+      "Ka1",
+      "Qb2#"
+    ],
+    "themes": [
+      "Atracción",
+      "Final",
+      "Horquilla",
+      "Línea larga",
+      "Jaque mate",
+      "Mate en 3",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "attraction",
+      "endgame",
+      "fork",
+      "long",
+      "mate",
+      "mateIn3",
+      "sacrifice"
+    ],
+    "rating": 1639,
+    "popularity": 95,
+    "sourceUrl": "https://lichess.org/game/4CQUrihz#73",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b2a2",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "08dao",
+    "fen": "2k3nb/1b6/p1nppq2/8/2P1PNp1/3Q2P1/P4PB1/2KR4 b - - 0 26",
+    "setupFen": "2k3nb/1b6/p1nppq2/8/2P1PNp1/3p2P1/P2Q1PB1/2KR4 w - - 0 26",
+    "setupMove": "d2d3",
+    "solution": [
+      "f6b2"
+    ],
+    "solutionSan": [
+      "Qb2#"
+    ],
+    "themes": [
+      "Partida de maestros",
+      "Jaque mate",
+      "Mate en 1",
+      "Medio juego",
+      "Una jugada"
+    ],
+    "themesRaw": [
+      "master",
+      "mate",
+      "mateIn1",
+      "middlegame",
+      "oneMove"
+    ],
+    "rating": 1685,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/PZzKQpAr#51",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f6b2",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0lrcq",
+    "fen": "R7/1P6/4pk2/4b3/4K2p/P3P2p/6r1/8 w - - 0 36",
+    "setupFen": "R7/1P6/4pk2/4b3/4K1pp/P3P2P/6r1/8 b - - 1 35",
+    "setupMove": "g4h3",
+    "solution": [
+      "a8f8",
+      "f6e7",
+      "e4e5",
+      "e7f8",
+      "b7b8q"
+    ],
+    "solutionSan": [
+      "Rf8+",
+      "Ke7",
+      "Kxe5",
+      "Kxf8",
+      "b8=Q+"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Golpe decisivo",
+      "Desviación",
+      "Final",
+      "Línea larga",
+      "Coronación"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "crushing",
+      "deflection",
+      "endgame",
+      "long",
+      "promotion"
+    ],
+    "rating": 1687,
+    "popularity": 95,
+    "sourceUrl": "https://lichess.org/game/vyWjCrda/black#70",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "a8f8",
+    "bestEval": 233,
+    "altEval": 302,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0SUew",
+    "fen": "Qr1k1b1r/3nq1p1/4p2p/2p5/8/P7/1B3PPP/R2R2K1 w - - 4 27",
+    "setupFen": "Q2k1b1r/3nq1p1/4p2p/1rp5/8/P7/1B3PPP/R2R2K1 b - - 3 26",
+    "setupMove": "b5b8",
+    "solution": [
+      "a8b8"
+    ],
+    "solutionSan": [
+      "Qxb8#"
+    ],
+    "themes": [
+      "Jaque mate",
+      "Mate en 1",
+      "Medio juego",
+      "Una jugada",
+      "Clavada"
+    ],
+    "themesRaw": [
+      "mate",
+      "mateIn1",
+      "middlegame",
+      "oneMove",
+      "pin"
+    ],
+    "rating": 1698,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/AdkefMFT/black#52",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "a8b8",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0wmTy",
+    "fen": "3r1rk1/p4pp1/2p2n1p/P1N2b2/5P2/2N1Q3/P3B1PP/q1B1KR2 b - - 2 21",
+    "setupFen": "3r1rk1/p4pp1/2p2n1p/P1N2b2/5P2/2N5/P2QB1PP/q1B1KR2 w - - 1 21",
+    "setupMove": "d2e3",
+    "solution": [
+      "f8e8",
+      "c5b3",
+      "e8e3",
+      "b3a1",
+      "e3c3"
+    ],
+    "solutionSan": [
+      "Rfe8",
+      "Nb3",
+      "Rxe3",
+      "Nxa1",
+      "Rxc3"
+    ],
+    "themes": [
+      "Ventaja",
+      "Línea larga",
+      "Medio juego",
+      "Clavada"
+    ],
+    "themesRaw": [
+      "advantage",
+      "long",
+      "middlegame",
+      "pin"
+    ],
+    "rating": 1731,
+    "popularity": 92,
+    "sourceUrl": "https://lichess.org/game/cdwk7rH0#41",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f8e8",
+    "bestEval": 545,
+    "altEval": 545,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0SpLA",
+    "fen": "1r4r1/p2nkpb1/2pN3n/4P2p/3P4/1P3P2/P1P2P1P/R3KBR1 b Q - 0 17",
+    "setupFen": "1r4r1/p2nkpb1/2pN3n/4P2p/3P4/5P2/PPP2P1P/R3KBR1 w Q - 3 17",
+    "setupMove": "b2b3",
+    "solution": [
+      "d7e5",
+      "d4e5",
+      "g7e5"
+    ],
+    "solutionSan": [
+      "Nxe5",
+      "dxe5",
+      "Bxe5"
+    ],
+    "themes": [
+      "Ventaja",
+      "Partida de maestros",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "advantage",
+      "master",
+      "middlegame",
+      "short"
+    ],
+    "rating": 1741,
+    "popularity": 92,
+    "sourceUrl": "https://lichess.org/game/0WKxoIu7#33",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "Queens_Pawn_Game",
+      "Queens_Pawn_Game_Accelerated_London_System"
+    ],
+    "bestUci": "d7e5",
+    "bestEval": 355,
+    "altEval": 360,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0nq6s",
+    "fen": "R7/2r3pk/P1p4p/2P2p2/1n3P2/5P2/6PP/B6K b - - 4 47",
+    "setupFen": "4R3/2r3pk/P1p4p/2P2p2/1n3P2/5P2/6PP/B6K w - - 3 47",
+    "setupMove": "e8a8",
+    "solution": [
+      "c7d7",
+      "g2g3",
+      "d7d1",
+      "h1g2",
+      "d1a1"
+    ],
+    "solutionSan": [
+      "Rd7",
+      "g3",
+      "Rd1+",
+      "Kg2",
+      "Rxa1"
+    ],
+    "themes": [
+      "Ventaja",
+      "Final",
+      "Horquilla",
+      "Línea larga",
+      "Jugada tranquila"
+    ],
+    "themesRaw": [
+      "advantage",
+      "endgame",
+      "fork",
+      "long",
+      "quietMove"
+    ],
+    "rating": 1745,
+    "popularity": 94,
+    "sourceUrl": "https://lichess.org/game/coUEmp23#93",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "c7d7",
+    "bestEval": 232,
+    "altEval": 223,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0blcF",
+    "fen": "3k4/4RP2/1p2K3/p6r/P7/6P1/7P/8 b - - 0 39",
+    "setupFen": "3k4/4R3/1p2KP2/p6r/P7/6P1/7P/8 w - - 5 39",
+    "setupMove": "f6f7",
+    "solution": [
+      "h5h6",
+      "e6d5",
+      "d8e7",
+      "f7f8q",
+      "e7f8"
+    ],
+    "solutionSan": [
+      "Rh6+",
+      "Kd5",
+      "Kxe7",
+      "f8=Q+",
+      "Kxf8"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Desviación",
+      "Final",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "crushing",
+      "deflection",
+      "endgame",
+      "long",
+      "rookEndgame"
+    ],
+    "rating": 1749,
+    "popularity": 95,
+    "sourceUrl": "https://lichess.org/game/KroybNG3#77",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h5h6",
+    "bestEval": 652,
+    "altEval": 668,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0px1q",
+    "fen": "5r1k/6p1/3pB1p1/2pP4/2P5/2B1b2n/1P4PP/R6K b - - 8 37",
+    "setupFen": "5r1k/6p1/3pB1p1/2pP4/2P5/2B1b2n/1P4PP/R5K1 w - - 7 37",
+    "setupMove": "g1h1",
+    "solution": [
+      "h3f2",
+      "h1g1",
+      "f2d1",
+      "g1h1",
+      "f8f1"
+    ],
+    "solutionSan": [
+      "Nf2+",
+      "Kg1",
+      "Nd1+",
+      "Kh1",
+      "Rf1#"
+    ],
+    "themes": [
+      "Mate del pasillo",
+      "Ataque descubierto",
+      "Final",
+      "Línea larga",
+      "Jaque mate",
+      "Mate en 3"
+    ],
+    "themesRaw": [
+      "backRankMate",
+      "discoveredAttack",
+      "endgame",
+      "long",
+      "mate",
+      "mateIn3"
+    ],
+    "rating": 1757,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/JucqfVQb#73",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h3f2",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0Xdt4",
+    "fen": "5rk1/8/P7/3p4/4b3/8/3K2p1/6Q1 b - - 0 60",
+    "setupFen": "5rk1/8/8/P2p4/4b3/8/3K2p1/6Q1 w - - 1 60",
+    "setupMove": "a5a6",
+    "solution": [
+      "f8f1",
+      "a6a7",
+      "d5d4",
+      "g1d4",
+      "g2g1q"
+    ],
+    "solutionSan": [
+      "Rf1",
+      "a7",
+      "d4",
+      "Qxd4",
+      "g1=Q"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Golpe decisivo",
+      "Final",
+      "Línea larga",
+      "Coronación",
+      "Jugada tranquila"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "crushing",
+      "endgame",
+      "long",
+      "promotion",
+      "quietMove"
+    ],
+    "rating": 1789,
+    "popularity": 92,
+    "sourceUrl": "https://lichess.org/game/C05tnG1U#119",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f8f1",
+    "bestEval": 318,
+    "altEval": 490,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0n3fs",
+    "fen": "8/5pk1/6p1/2KNP3/1PPnNP2/7p/6r1/R7 b - - 3 53",
+    "setupFen": "8/5pk1/1K4p1/3NP3/1PPnNP2/7p/6r1/R7 w - - 2 53",
+    "setupMove": "b6c5",
+    "solution": [
+      "d4b3",
+      "c5b6",
+      "b3a1",
+      "c4c5",
+      "h3h2"
+    ],
+    "solutionSan": [
+      "Nb3+",
+      "Kb6",
+      "Nxa1",
+      "c5",
+      "h2"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Golpe decisivo",
+      "Final",
+      "Horquilla",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "crushing",
+      "endgame",
+      "fork",
+      "long"
+    ],
+    "rating": 1789,
+    "popularity": 92,
+    "sourceUrl": "https://lichess.org/game/WQuC6EUw#105",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "d4b3",
+    "bestEval": 308,
+    "altEval": 339,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0cn6v",
+    "fen": "8/p4R2/1p6/1P1nk1p1/P1R5/2pK4/4r3/8 b - - 11 53",
+    "setupFen": "8/p4R2/1p6/1P1nk1p1/P1R5/2p5/2K1r3/8 w - - 10 53",
+    "setupMove": "c2d3",
+    "solution": [
+      "e2d2"
+    ],
+    "solutionSan": [
+      "Rd2#"
+    ],
+    "themes": [
+      "Final",
+      "Jaque mate",
+      "Mate en 1",
+      "Una jugada"
+    ],
+    "themesRaw": [
+      "endgame",
+      "mate",
+      "mateIn1",
+      "oneMove"
+    ],
+    "rating": 1791,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/6jyDI9WK#105",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e2d2",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0ly9C",
+    "fen": "rn1qkb1r/pp3pp1/7p/1bpP4/4N3/5N2/PP2QPPP/R3K2R w KQkq - 0 13",
+    "setupFen": "rn1qkb1r/pp1b1pp1/7p/1BpP4/4N3/5N2/PP2QPPP/R3K2R b KQkq - 4 12",
+    "setupMove": "d7b5",
+    "solution": [
+      "e4f6"
+    ],
+    "solutionSan": [
+      "Nf6#"
+    ],
+    "themes": [
+      "Jaque doble",
+      "Jaque mate",
+      "Mate en 1",
+      "Medio juego",
+      "Una jugada"
+    ],
+    "themesRaw": [
+      "doubleCheck",
+      "mate",
+      "mateIn1",
+      "middlegame",
+      "oneMove"
+    ],
+    "rating": 1819,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/mmd3bUmn/black#24",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "French_Defense",
+      "French_Defense_Diemer-Duhm_Gambit_Accepted"
+    ],
+    "bestUci": "e4f6",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0QDkZ",
+    "fen": "4rk2/p2q1pp1/1p3n1p/2bp4/3n4/2NBB1Q1/PPP2PPP/R5K1 w - - 0 20",
+    "setupFen": "4rk2/pp1q1pp1/5n1p/2bp4/3n4/2NBB1Q1/PPP2PPP/R5K1 b - - 6 19",
+    "setupMove": "b7b6",
+    "solution": [
+      "e3d4",
+      "c5d4",
+      "d3b5",
+      "d7f5",
+      "b5e8"
+    ],
+    "solutionSan": [
+      "Bxd4",
+      "Bxd4",
+      "Bb5",
+      "Qf5",
+      "Bxe8"
+    ],
+    "themes": [
+      "Ventaja",
+      "Línea larga",
+      "Medio juego",
+      "Ensartada"
+    ],
+    "themesRaw": [
+      "advantage",
+      "long",
+      "middlegame",
+      "skewer"
+    ],
+    "rating": 1821,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/a19Isd7m/black#38",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e3d4",
+    "bestEval": 318,
+    "altEval": 342,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "05eyk",
+    "fen": "1r1qk2r/3n1ppp/2Q1pn2/b2p4/3P4/1PN1P3/P2B1PPP/R3K1NR b KQk - 0 14",
+    "setupFen": "1r1qk2r/3n1ppp/2Q1pn2/b2p4/3P4/2N1P3/PP1B1PPP/R3K1NR w KQk - 7 14",
+    "setupMove": "b2b3",
+    "solution": [
+      "b8c8",
+      "c6b5",
+      "a5c3",
+      "d2c3",
+      "c8c3"
+    ],
+    "solutionSan": [
+      "Rc8",
+      "Qb5",
+      "Bxc3",
+      "Bxc3",
+      "Rxc3"
+    ],
+    "themes": [
+      "Ventaja",
+      "Línea larga",
+      "Apertura"
+    ],
+    "themesRaw": [
+      "advantage",
+      "long",
+      "opening"
+    ],
+    "rating": 1846,
+    "popularity": 92,
+    "sourceUrl": "https://lichess.org/game/lkIDSbQR#27",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "Queens_Pawn_Game",
+      "Queens_Pawn_Game_Other_variations"
+    ],
+    "bestUci": "b8c8",
+    "bestEval": 356,
+    "altEval": 400,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0cHTA",
+    "fen": "6k1/2P1b1pp/4b3/1B1pp3/Q1p5/2N2r2/1PP2qPP/6RK b - - 1 28",
+    "setupFen": "6k1/2P1b1pp/4b3/1B1pp3/Q1p5/2N2r2/1PP2qPP/3R3K w - - 0 28",
+    "setupMove": "d1g1",
+    "solution": [
+      "f2g1",
+      "h1g1",
+      "e7c5",
+      "g1h1",
+      "f3f1"
+    ],
+    "solutionSan": [
+      "Qxg1+",
+      "Kxg1",
+      "Bc5+",
+      "Kh1",
+      "Rf1#"
+    ],
+    "themes": [
+      "Atracción",
+      "Mate del pasillo",
+      "Línea larga",
+      "Jaque mate",
+      "Mate en 3",
+      "Medio juego",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "attraction",
+      "backRankMate",
+      "long",
+      "mate",
+      "mateIn3",
+      "middlegame",
+      "sacrifice"
+    ],
+    "rating": 1874,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/IBouQecA#55",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f2g1",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0gugF",
+    "fen": "6k1/1p3p2/4p3/2P4p/3Pn1p1/1R1NP1P1/5PKP/3r4 b - - 3 33",
+    "setupFen": "6k1/1p3p2/4p3/2P4p/3Pn1p1/1R1NP1P1/5P1P/3r1K2 w - - 2 33",
+    "setupMove": "f1g2",
+    "solution": [
+      "e4d2",
+      "b3c3",
+      "d2f3",
+      "c3c1",
+      "d1d3"
+    ],
+    "solutionSan": [
+      "Nd2",
+      "Rc3",
+      "Nf3",
+      "Rc1",
+      "Rxd3"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Ataque descubierto",
+      "Final",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "crushing",
+      "discoveredAttack",
+      "endgame",
+      "long"
+    ],
+    "rating": 1876,
+    "popularity": 92,
+    "sourceUrl": "https://lichess.org/game/xCOZk1NM#65",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e4d2",
+    "bestEval": 404,
+    "altEval": 393,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "06ala",
+    "fen": "8/1p5p/p5p1/3Nkp2/7r/P3K3/1P1R3P/8 b - - 1 31",
+    "setupFen": "8/1p5p/p5p1/4kp2/7r/P1N1K3/1P1R3P/8 w - - 0 31",
+    "setupMove": "c3d5",
+    "solution": [
+      "h4h3",
+      "e3f2",
+      "h3h2"
+    ],
+    "solutionSan": [
+      "Rh3+",
+      "Kf2",
+      "Rxh2+"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Interferencia",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "interference",
+      "short"
+    ],
+    "rating": 1907,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/JRLLW2bi#61",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h4h3",
+    "bestEval": 595,
+    "altEval": 630,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0cApJ",
+    "fen": "6k1/5p1p/pnp3p1/8/8/Pr3N2/1P1R1PPP/7K w - - 8 29",
+    "setupFen": "6k1/5p1p/p1p3p1/3n4/8/Pr3N2/1P1R1PPP/7K b - - 7 28",
+    "setupMove": "d5b6",
+    "solution": [
+      "f3d4",
+      "b6c4",
+      "d4b3",
+      "c4d2",
+      "b3d2"
+    ],
+    "solutionSan": [
+      "Nd4",
+      "Nc4",
+      "Nxb3",
+      "Nxd2",
+      "Nxd2"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Línea larga",
+      "Pieza atrapada"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "long",
+      "trappedPiece"
+    ],
+    "rating": 1921,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/fzOFAdwj/black#56",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f3d4",
+    "bestEval": 476,
+    "altEval": 494,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0oBJd",
+    "fen": "8/2p1n2k/3p2pb/Q2Pp1qp/N3P1b1/1P6/4N3/2BKR3 b - - 5 34",
+    "setupFen": "8/2p1n2k/3p2pb/Q2Pp1qp/N3P1b1/BP6/4N3/3KR3 w - - 4 34",
+    "setupMove": "a3c1",
+    "solution": [
+      "g5c1"
+    ],
+    "solutionSan": [
+      "Qxc1#"
+    ],
+    "themes": [
+      "Jaque mate",
+      "Mate en 1",
+      "Medio juego",
+      "Una jugada",
+      "Clavada"
+    ],
+    "themesRaw": [
+      "mate",
+      "mateIn1",
+      "middlegame",
+      "oneMove",
+      "pin"
+    ],
+    "rating": 1932,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/zk8MQWqP#67",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g5c1",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0Z7Nm",
+    "fen": "8/7p/7k/8/5P2/6r1/4R2r/R4K2 b - - 1 33",
+    "setupFen": "4R3/7p/7k/8/5P2/6r1/7r/R4K2 w - - 0 33",
+    "setupMove": "e8e2",
+    "solution": [
+      "g3f3",
+      "f1e1",
+      "h2h1",
+      "e1d2",
+      "h1a1"
+    ],
+    "solutionSan": [
+      "Rf3+",
+      "Ke1",
+      "Rh1+",
+      "Kd2",
+      "Rxa1"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Rey expuesto",
+      "Línea larga",
+      "Ensartada"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "exposedKing",
+      "long",
+      "rookEndgame",
+      "skewer"
+    ],
+    "rating": 1942,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/Ns0se4a1#65",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g3f3",
+    "bestEval": 643,
+    "altEval": 679,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0OwCU",
+    "fen": "6k1/p3rp1p/1pN3pB/2nn4/4r3/Q1P4P/PP3PP1/6K1 b - - 0 27",
+    "setupFen": "6k1/p3rp1p/1pp3pB/2nn4/3Nr3/Q1P4P/PP3PP1/6K1 w - - 4 27",
+    "setupMove": "d4c6",
+    "solution": [
+      "e4a4",
+      "c6e7",
+      "d5e7",
+      "a3a4",
+      "c5a4"
+    ],
+    "solutionSan": [
+      "Ra4",
+      "Nxe7+",
+      "Nxe7",
+      "Qxa4",
+      "Nxa4"
+    ],
+    "themes": [
+      "Ventaja",
+      "Línea larga",
+      "Medio juego",
+      "Sacrificio",
+      "Pieza atrapada"
+    ],
+    "themesRaw": [
+      "advantage",
+      "long",
+      "middlegame",
+      "sacrifice",
+      "trappedPiece"
+    ],
+    "rating": 1949,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/FjgX61WI#53",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e7d7",
+    "bestEval": -257,
+    "altEval": 428,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "alternativa"
+  },
+  {
+    "id": "0Iq7Y",
+    "fen": "8/4Q1B1/p5p1/1p5p/P2p1k2/7P/1r3qPK/8 w - - 6 43",
+    "setupFen": "8/4Q1B1/p5p1/1p4kp/P2p4/7P/1r3qPK/8 b - - 5 42",
+    "setupMove": "g5f4",
+    "solution": [
+      "e7e5"
+    ],
+    "solutionSan": [
+      "Qe5#"
+    ],
+    "themes": [
+      "Final",
+      "Jaque mate",
+      "Mate en 1",
+      "Una jugada"
+    ],
+    "themesRaw": [
+      "endgame",
+      "mate",
+      "mateIn1",
+      "oneMove"
+    ],
+    "rating": 1953,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/ZAzJzm6m/black#84",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e7e5",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "04RJ0",
+    "fen": "2r5/3bkp2/1Q2p1pq/1B1p4/p2P4/P1P5/1P3PPP/4R1K1 b - - 0 33",
+    "setupFen": "2r5/3bkp2/1Q2p1pq/1p1p4/p2P4/P1PB4/1P3PPP/4R1K1 w - - 2 33",
+    "setupMove": "d3b5",
+    "solution": [
+      "h6d2",
+      "e1b1",
+      "d2c2",
+      "b5d3",
+      "c2d3"
+    ],
+    "solutionSan": [
+      "Qd2",
+      "Rb1",
+      "Qc2",
+      "Bd3",
+      "Qxd3"
+    ],
+    "themes": [
+      "Ventaja",
+      "Final",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "advantage",
+      "endgame",
+      "long"
+    ],
+    "rating": 1953,
+    "popularity": 95,
+    "sourceUrl": "https://lichess.org/game/nlLq7ywP#65",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h6d2",
+    "bestEval": 27,
+    "altEval": 347,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "alternativa"
+  },
+  {
+    "id": "0PDtt",
+    "fen": "6k1/p4qB1/1p2Qn2/7p/8/8/P4K1P/4R3 b - - 0 41",
+    "setupFen": "6k1/p4qB1/1p2pn2/7p/4Q3/8/P4K1P/4R3 w - - 0 41",
+    "setupMove": "e4e6",
+    "solution": [
+      "f6e4",
+      "f2e3",
+      "f7e6"
+    ],
+    "solutionSan": [
+      "Ne4+",
+      "Ke3",
+      "Qxe6"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Jaque doble",
+      "Final",
+      "Interferencia",
+      "Jugada intermedia",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "doubleCheck",
+      "endgame",
+      "interference",
+      "intermezzo",
+      "short"
+    ],
+    "rating": 1981,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/boNzo7jE#81",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f6e4",
+    "bestEval": 513,
+    "altEval": 595,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0xPD1",
+    "fen": "5r1k/ppb4p/8/2pp2p1/7q/1PPP2PP/P1QB1nBK/R7 w - - 3 27",
+    "setupFen": "5r1k/ppb4p/8/2pp2pq/8/1PPP2PP/P1QB1nBK/R7 b - - 2 26",
+    "setupMove": "h5h4",
+    "solution": [
+      "d2f4",
+      "c7f4",
+      "c2f2"
+    ],
+    "solutionSan": [
+      "Bf4",
+      "Bxf4",
+      "Qxf2"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Ataque descubierto",
+      "Interferencia",
+      "Partida de maestros",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "discoveredAttack",
+      "interference",
+      "master",
+      "middlegame",
+      "short"
+    ],
+    "rating": 2008,
+    "popularity": 92,
+    "sourceUrl": "https://lichess.org/game/bUrgLK33/black#52",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "d2f4",
+    "bestEval": -8,
+    "altEval": 259,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "alternativa"
+  },
+  {
+    "id": "0TttQ",
+    "fen": "8/K3k3/1PP3P1/8/P5p1/6bp/6P1/8 b - - 0 50",
+    "setupFen": "8/K3k3/2P3P1/1P6/P5p1/6bp/6P1/8 w - - 0 50",
+    "setupMove": "b5b6",
+    "solution": [
+      "h3g2",
+      "c6c7",
+      "g3c7",
+      "b6c7",
+      "g2g1q"
+    ],
+    "solutionSan": [
+      "hxg2",
+      "c7",
+      "Bxc7",
+      "bxc7",
+      "g1=Q+"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Golpe decisivo",
+      "Final",
+      "Línea larga",
+      "Coronación"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "bishopEndgame",
+      "crushing",
+      "endgame",
+      "long",
+      "promotion"
+    ],
+    "rating": 2017,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/kGg4wfrO#99",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h3g2",
+    "bestEval": 163,
+    "altEval": 401,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "046AR",
+    "fen": "3r1b1r/pp4pk/2p1p2p/5b2/3Pq3/2P2BP1/PP1K3P/R1BQ3R b - - 4 20",
+    "setupFen": "3r1b1r/pp4pk/2p1p2p/5b1B/3Pq3/2P3P1/PP1K3P/R1BQ3R w - - 3 20",
+    "setupMove": "h5f3",
+    "solution": [
+      "d8d4",
+      "c3d4",
+      "f8b4"
+    ],
+    "solutionSan": [
+      "Rxd4+",
+      "cxd4",
+      "Bb4#"
+    ],
+    "themes": [
+      "Jaque mate",
+      "Mate en 2",
+      "Medio juego",
+      "Sacrificio",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "sacrifice",
+      "short"
+    ],
+    "rating": 2038,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/YDapWTRT#39",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "d8d4",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "12KNy",
+    "fen": "3r1r2/1p3pk1/4pNp1/6qp/8/2Q2R2/6PP/2b4K w - - 0 32",
+    "setupFen": "3r1r2/1p3pk1/4pNp1/6qp/8/2Q1bR2/6PP/2R4K b - - 1 31",
+    "setupMove": "e3c1",
+    "solution": [
+      "f6e8",
+      "g7g8",
+      "c3g7"
+    ],
+    "solutionSan": [
+      "Ne8+",
+      "Kg8",
+      "Qg7#"
+    ],
+    "themes": [
+      "Jaque doble",
+      "Jaque mate",
+      "Mate en 2",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "doubleCheck",
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "short"
+    ],
+    "rating": 2040,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/Fkvl1QYj/black#62",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f6e8",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0jfLO",
+    "fen": "r3q1r1/pp2n1k1/2b1p3/4P3/2P3p1/1B5R/P4P1P/2QR2K1 w - - 0 30",
+    "setupFen": "r3q1r1/pp2n1Bk/2b1p3/4P3/2P3p1/1B5R/P4P1P/2QR2K1 b - - 0 29",
+    "setupMove": "h7g7",
+    "solution": [
+      "c1h6",
+      "g7f7",
+      "h6f6"
+    ],
+    "solutionSan": [
+      "Qh6+",
+      "Kf7",
+      "Qf6#"
+    ],
+    "themes": [
+      "Jaque mate",
+      "Mate en 2",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "short"
+    ],
+    "rating": 2045,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/nbg6MfRy/black#58",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "c1h6",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0BdVI",
+    "fen": "5k2/4qr2/5n1R/p1Q1pP2/4p3/2PP4/1r3P2/R3K3 w Q - 2 30",
+    "setupFen": "3q1k2/5r2/5n1R/p1Q1pP2/4p3/2PP4/1r3P2/R3K3 b Q - 1 29",
+    "setupMove": "d8e7",
+    "solution": [
+      "c5c8",
+      "e7e8",
+      "h6h8",
+      "f8g7",
+      "h8e8"
+    ],
+    "solutionSan": [
+      "Qc8+",
+      "Qe8",
+      "Rh8+",
+      "Kg7",
+      "Rxe8"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Rey expuesto",
+      "Línea larga",
+      "Medio juego",
+      "Ensartada"
+    ],
+    "themesRaw": [
+      "crushing",
+      "exposedKing",
+      "long",
+      "middlegame",
+      "skewer"
+    ],
+    "rating": 2047,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/UKiedRPX/black#58",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "c5c8",
+    "bestEval": 388,
+    "altEval": 407,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "08DYP",
+    "fen": "2r2r2/p4kb1/2N3pp/1BN2n2/8/P7/1P4PP/4R1K1 w - - 3 30",
+    "setupFen": "2r2r2/p4kb1/2N3pp/1BN5/8/P3n3/1P4PP/4R1K1 b - - 2 29",
+    "setupMove": "e3f5",
+    "solution": [
+      "b5c4",
+      "f7f6",
+      "c5e4"
+    ],
+    "solutionSan": [
+      "Bc4+",
+      "Kf6",
+      "Ne4#"
+    ],
+    "themes": [
+      "Jaque mate",
+      "Mate en 2",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "short"
+    ],
+    "rating": 2052,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/vNpf3Hbb/black#58",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b5c4",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0FlIr",
+    "fen": "5rrk/1pqb1p1p/p2ppR2/2p1n1BP/P3P3/3P4/1PP2Q2/6RK w - - 7 26",
+    "setupFen": "r5rk/1pqb1p1p/p2ppR2/2p1n1BP/P3P3/3P4/1PP2Q2/6RK b - - 6 25",
+    "setupMove": "a8f8",
+    "solution": [
+      "f6f7",
+      "f8f7",
+      "g5f6",
+      "g8g7",
+      "f6g7"
+    ],
+    "solutionSan": [
+      "Rxf7",
+      "Rxf7",
+      "Bf6+",
+      "Rgg7",
+      "Bxg7+"
+    ],
+    "themes": [
+      "Ventaja",
+      "Ataque al flanco de rey",
+      "Línea larga",
+      "Medio juego",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "advantage",
+      "clearance",
+      "kingsideAttack",
+      "long",
+      "middlegame",
+      "sacrifice"
+    ],
+    "rating": 2056,
+    "popularity": 92,
+    "sourceUrl": "https://lichess.org/game/NCS90X24/black#50",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f6f7",
+    "bestEval": 272,
+    "altEval": 549,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0lhHD",
+    "fen": "1r2b2Q/2R2Bp1/3p1kP1/8/1p6/pP6/q3N3/4K3 b - - 1 41",
+    "setupFen": "1r2b2Q/2R2Bp1/3p1kP1/8/1p6/pP6/q2KN3/8 w - - 0 41",
+    "setupMove": "d2e1",
+    "solution": [
+      "a2e2",
+      "e1e2",
+      "e8b5",
+      "e2e3",
+      "b8h8"
+    ],
+    "solutionSan": [
+      "Qxe2+",
+      "Kxe2",
+      "Bb5+",
+      "Ke3",
+      "Rxh8"
+    ],
+    "themes": [
+      "Atracción",
+      "Golpe decisivo",
+      "Ataque descubierto",
+      "Rey expuesto",
+      "Línea larga",
+      "Medio juego",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "attraction",
+      "crushing",
+      "discoveredAttack",
+      "exposedKing",
+      "long",
+      "middlegame",
+      "sacrifice"
+    ],
+    "rating": 2059,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/V2p4nYOG#81",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "a2e2",
+    "bestEval": 362,
+    "altEval": 423,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0Vkht",
+    "fen": "3r1rk1/5qpp/p1p1p3/1pN1P3/4Q3/4P3/PP3PPP/3R1RK1 b - - 3 25",
+    "setupFen": "3r1rk1/5qpp/p1p1p3/1pN1P3/8/3QP3/PP3PPP/3R1RK1 w - - 2 25",
+    "setupMove": "d3e4",
+    "solution": [
+      "f7f2",
+      "f1f2",
+      "d8d1",
+      "f2f1",
+      "d1f1"
+    ],
+    "solutionSan": [
+      "Qxf2+",
+      "Rxf2",
+      "Rxd1+",
+      "Rf1",
+      "Rdxf1#"
+    ],
+    "themes": [
+      "Desviación",
+      "Ataque al flanco de rey",
+      "Línea larga",
+      "Jaque mate",
+      "Mate en 3",
+      "Medio juego",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "deflection",
+      "kingsideAttack",
+      "long",
+      "mate",
+      "mateIn3",
+      "middlegame",
+      "sacrifice"
+    ],
+    "rating": 2062,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/OK6YUx7y#49",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f7f2",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0kTYS",
+    "fen": "5rk1/1p1b1p2/4p1p1/3nP1NP/p2N3Q/P1q5/2B4P/2KR3R b - - 1 25",
+    "setupFen": "5rk1/1p1b1p2/4p1p1/3nP1NP/p2N3Q/P1qB4/7P/2KR3R w - - 0 25",
+    "setupMove": "d3c2",
+    "solution": [
+      "c3a3",
+      "c1b1",
+      "d5c3"
+    ],
+    "solutionSan": [
+      "Qxa3+",
+      "Kb1",
+      "Nc3#"
+    ],
+    "themes": [
+      "Jaque mate",
+      "Mate en 2",
+      "Medio juego",
+      "Ataque al flanco de dama",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "queensideAttack",
+      "short"
+    ],
+    "rating": 2064,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/TWtDEEhX#49",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "c3a3",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0SzFb",
+    "fen": "4r1k1/p4ppp/1pp5/2b3Bn/2P5/5P1q/PPP2P1P/3RR1K1 w - - 0 23",
+    "setupFen": "2r1Q1k1/p4ppp/1pp5/2b3Bn/2P5/5P1q/PPP2P1P/3RR1K1 b - - 6 22",
+    "setupMove": "c8e8",
+    "solution": [
+      "e1e8",
+      "c5f8",
+      "e8f8",
+      "g8f8",
+      "d1d8"
+    ],
+    "solutionSan": [
+      "Rxe8+",
+      "Bf8",
+      "Rxf8+",
+      "Kxf8",
+      "Rd8#"
+    ],
+    "themes": [
+      "Atracción",
+      "Ataque al flanco de rey",
+      "Línea larga",
+      "Jaque mate",
+      "Mate en 3",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "attraction",
+      "kingsideAttack",
+      "long",
+      "mate",
+      "mateIn3",
+      "middlegame"
+    ],
+    "rating": 2068,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/3fCX2Yyl/black#44",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e1e8",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0JYHq",
+    "fen": "6k1/pp2r1p1/2p4n/3p3B/3P2Q1/1P6/PKPq4/5R2 w - - 4 33",
+    "setupFen": "6k1/pp2rnp1/2p5/3p3B/3P2Q1/1P6/PKPq4/5R2 b - - 3 32",
+    "setupMove": "f7h6",
+    "solution": [
+      "f1f8",
+      "g8f8",
+      "g4c8",
+      "e7e8",
+      "c8e8"
+    ],
+    "solutionSan": [
+      "Rf8+",
+      "Kxf8",
+      "Qc8+",
+      "Re8",
+      "Qxe8#"
+    ],
+    "themes": [
+      "Atracción",
+      "Final",
+      "Línea larga",
+      "Jaque mate",
+      "Mate en 3",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "attraction",
+      "endgame",
+      "long",
+      "mate",
+      "mateIn3",
+      "sacrifice"
+    ],
+    "rating": 2079,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/jz80lSC3/black#64",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f1f8",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "03wlC",
+    "fen": "7r/1k2P3/3p4/P7/1P5B/4Rp1K/3n4/8 b - - 0 44",
+    "setupFen": "7r/1k6/3pP3/P7/1P5B/4Rp1K/3n4/8 w - - 5 44",
+    "setupMove": "e6e7",
+    "solution": [
+      "f3f2",
+      "e7e8q",
+      "f2f1q"
+    ],
+    "solutionSan": [
+      "f2",
+      "e8=Q",
+      "f1=Q+"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Golpe decisivo",
+      "Final",
+      "Partida de maestros",
+      "Clavada",
+      "Coronación",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "crushing",
+      "endgame",
+      "master",
+      "pin",
+      "promotion",
+      "short"
+    ],
+    "rating": 2095,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/d9HjNXdX#87",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f3f2",
+    "bestEval": 415,
+    "altEval": 415,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "06t19",
+    "fen": "3r2k1/p7/6p1/8/6q1/1PQ2p2/P4P1P/6RK b - - 1 38",
+    "setupFen": "3r2k1/p7/6p1/8/6q1/1PQ2p2/P4P1P/R6K w - - 0 38",
+    "setupMove": "a1g1",
+    "solution": [
+      "g4g1",
+      "h1g1",
+      "d8d1",
+      "c3e1",
+      "d1e1"
+    ],
+    "solutionSan": [
+      "Qxg1+",
+      "Kxg1",
+      "Rd1+",
+      "Qe1",
+      "Rxe1#"
+    ],
+    "themes": [
+      "Final",
+      "Línea larga",
+      "Jaque mate",
+      "Mate en 3",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "endgame",
+      "long",
+      "mate",
+      "mateIn3",
+      "sacrifice"
+    ],
+    "rating": 2098,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/28lKw08v#75",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g4g1",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "104Fg",
+    "fen": "5Q2/1pr3pk/4r1Np/pP2p3/Pq6/4P2P/6P1/5RK1 w - - 2 38",
+    "setupFen": "5Qk1/1pr3p1/4r1Np/pP2p3/Pq6/4P2P/6P1/5RK1 b - - 1 37",
+    "setupMove": "g8h7",
+    "solution": [
+      "f8b4",
+      "a5b4",
+      "g6f8",
+      "h7g8",
+      "f8e6"
+    ],
+    "solutionSan": [
+      "Qxb4",
+      "axb4",
+      "Nf8+",
+      "Kg8",
+      "Nxe6"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Horquilla",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "fork",
+      "long"
+    ],
+    "rating": 2099,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/ru4jYSpJ/black#74",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f8b4",
+    "bestEval": 464,
+    "altEval": 458,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "03td2",
+    "fen": "1r6/3R4/2r2kp1/4pp1p/3Pp2P/4P1P1/R4PK1/8 w - - 0 42",
+    "setupFen": "1r6/3R4/2r1pkp1/5p1p/3Pp2P/4P1P1/R4PK1/8 b - - 5 41",
+    "setupMove": "e6e5",
+    "solution": [
+      "d4d5",
+      "c6b6",
+      "a2a7"
+    ],
+    "solutionSan": [
+      "d5",
+      "Rcb6",
+      "Raa7"
+    ],
+    "themes": [
+      "Ventaja",
+      "Defensa",
+      "Final",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "advantage",
+      "defensiveMove",
+      "endgame",
+      "rookEndgame",
+      "short"
+    ],
+    "rating": 2106,
+    "popularity": 91,
+    "sourceUrl": "https://lichess.org/game/JiloLXwL/black#82",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "d4d5",
+    "bestEval": 196,
+    "altEval": 268,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0CNfH",
+    "fen": "2r1r1k1/1p4p1/5p2/pP1Nn3/P2Q3P/2PB4/3KR1q1/3R4 b - - 1 35",
+    "setupFen": "2r1r1k1/1p4p1/5p2/pP1Nn3/P2Q3P/2PBR3/3K2q1/3R4 w - - 0 35",
+    "setupMove": "e3e2",
+    "solution": [
+      "e5f3",
+      "d2c1",
+      "e8e2"
+    ],
+    "solutionSan": [
+      "Nf3+",
+      "Kc1",
+      "Rxe2"
+    ],
+    "themes": [
+      "Ventaja",
+      "Desviación",
+      "Ataque descubierto",
+      "Horquilla",
+      "Partida de maestros",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "advantage",
+      "deflection",
+      "discoveredAttack",
+      "fork",
+      "master",
+      "middlegame",
+      "short"
+    ],
+    "rating": 2107,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/0VZEMoT0#69",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e5f3",
+    "bestEval": 225,
+    "altEval": 202,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0Ae6l",
+    "fen": "3r4/8/2p4p/6k1/P5r1/1P1B1RP1/8/6K1 w - - 9 40",
+    "setupFen": "3r4/8/2p3kp/8/P5r1/1P1B1RP1/8/6K1 b - - 8 39",
+    "setupMove": "g6g5",
+    "solution": [
+      "f3f5",
+      "g5g6",
+      "f5d5",
+      "g6f7",
+      "d5d8"
+    ],
+    "solutionSan": [
+      "Rf5+",
+      "Kg6",
+      "Rd5+",
+      "Kf7",
+      "Rxd8"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Ataque descubierto",
+      "Final",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "crushing",
+      "discoveredAttack",
+      "endgame",
+      "long"
+    ],
+    "rating": 2113,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/CMISlxAy/black#78",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f3f5",
+    "bestEval": 576,
+    "altEval": 573,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0cASf",
+    "fen": "3Q1bk1/pp5p/1n4p1/8/8/4P3/PPKB1nq1/R4R2 b - - 5 25",
+    "setupFen": "3Q1bk1/pp5p/1n4p1/8/8/4P3/PPKB1nq1/R6R w - - 4 25",
+    "setupMove": "h1f1",
+    "solution": [
+      "g2e4",
+      "c2c1",
+      "e4c4",
+      "d2c3",
+      "c4f1"
+    ],
+    "solutionSan": [
+      "Qe4+",
+      "Kc1",
+      "Qc4+",
+      "Bc3",
+      "Qxf1+"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Horquilla",
+      "Línea larga",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "crushing",
+      "fork",
+      "long",
+      "middlegame"
+    ],
+    "rating": 2121,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/A1qJj8xT#49",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g2e4",
+    "bestEval": 486,
+    "altEval": 502,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0BhD2",
+    "fen": "Q2r3r/1ppkbp2/3p2p1/3Pq3/2B1Pnp1/2N2P2/PPP4P/1R3K2 w - - 2 22",
+    "setupFen": "Q1kr3r/1pp1bp2/3p2p1/3Pq3/2B1Pnp1/2N2P2/PPP4P/1R3K2 b - - 1 21",
+    "setupMove": "c8d7",
+    "solution": [
+      "c4b5",
+      "c7c6",
+      "b5c6",
+      "b7c6",
+      "a8c6"
+    ],
+    "solutionSan": [
+      "Bb5+",
+      "c6",
+      "Bxc6+",
+      "bxc6",
+      "Qxc6#"
+    ],
+    "themes": [
+      "Línea larga",
+      "Jaque mate",
+      "Mate en 3",
+      "Medio juego",
+      "Ataque de rayos X"
+    ],
+    "themesRaw": [
+      "long",
+      "mate",
+      "mateIn3",
+      "middlegame",
+      "xRayAttack"
+    ],
+    "rating": 2129,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/PgWr8xXT/black#42",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "c4b5",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0dC8g",
+    "fen": "5rk1/R4p1p/8/3p3q/1P3Qnp/3B1bP1/5P2/4R1K1 b - - 1 27",
+    "setupFen": "5rk1/R4p1p/8/3p3q/1P1Q2np/3B1bP1/5P2/4R1K1 w - - 0 27",
+    "setupMove": "d4f4",
+    "solution": [
+      "h4g3",
+      "f4f3",
+      "g3f2",
+      "f3f2",
+      "g4f2"
+    ],
+    "solutionSan": [
+      "hxg3",
+      "Qxf3",
+      "gxf2+",
+      "Qxf2",
+      "Nxf2"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Golpe decisivo",
+      "Horquilla",
+      "Línea larga",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "crushing",
+      "fork",
+      "long",
+      "middlegame"
+    ],
+    "rating": 2129,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/Z9w0Qrvq#53",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h4g3",
+    "bestEval": 543,
+    "altEval": 540,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0udNS",
+    "fen": "3r2k1/5ppp/Q4n2/8/1Pr5/P2R3P/1B1KBqP1/7R b - - 4 26",
+    "setupFen": "3r2k1/5ppp/Q4n2/8/1Pr5/PR5P/1B1KBqP1/7R w - - 3 26",
+    "setupMove": "b3d3",
+    "solution": [
+      "f6e4",
+      "d2d1",
+      "d8d3",
+      "e2d3",
+      "f2d2"
+    ],
+    "solutionSan": [
+      "Ne4+",
+      "Kd1",
+      "Rxd3+",
+      "Bxd3",
+      "Qd2#"
+    ],
+    "themes": [
+      "Desviación",
+      "Rey expuesto",
+      "Línea larga",
+      "Jaque mate",
+      "Mate en 3",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "deflection",
+      "exposedKing",
+      "long",
+      "mate",
+      "mateIn3",
+      "middlegame"
+    ],
+    "rating": 2130,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/pYGQuCd1#51",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f6e4",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "06e87",
+    "fen": "3q1rk1/r5p1/4pn1R/pp3B2/3P4/5b1P/PPQ2P2/2K3R1 w - - 0 21",
+    "setupFen": "3q1rk1/rb4p1/4pn1R/pp3B2/3P4/5N1P/PPQ2P2/2K3R1 b - - 0 20",
+    "setupMove": "b7f3",
+    "solution": [
+      "f5e6",
+      "f8f7",
+      "g1g7"
+    ],
+    "solutionSan": [
+      "Bxe6+",
+      "Rff7",
+      "Rxg7+"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Ataque al flanco de rey",
+      "Medio juego",
+      "Clavada",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "kingsideAttack",
+      "middlegame",
+      "pin",
+      "short"
+    ],
+    "rating": 2139,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/gF4myuFi/black#40",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f5e6",
+    "bestEval": -1,
+    "altEval": 476,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "alternativa"
+  },
+  {
+    "id": "0sLLu",
+    "fen": "3k4/1p3Q2/2r1p1p1/2B5/3Pp3/2qn4/5P2/3KR3 w - - 5 42",
+    "setupFen": "8/1p1k1Q2/2r1p1p1/2B5/3Pp3/2qn4/5P2/3KR3 b - - 4 41",
+    "setupMove": "d7d8",
+    "solution": [
+      "c5e7",
+      "d8c7",
+      "e7b4",
+      "c7b8",
+      "b4c3"
+    ],
+    "solutionSan": [
+      "Be7+",
+      "Kc7",
+      "Bb4+",
+      "Kb8",
+      "Bxc3"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Ataque descubierto",
+      "Final",
+      "Rey expuesto",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "crushing",
+      "discoveredAttack",
+      "endgame",
+      "exposedKing",
+      "long"
+    ],
+    "rating": 2141,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/78aBAc7i/black#82",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "c5e7",
+    "bestEval": 456,
+    "altEval": 456,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0gFr6",
+    "fen": "6QR/5pp1/1p3qkp/p1bb4/P5P1/4P2P/5P2/6K1 w - - 3 33",
+    "setupFen": "6QR/5pp1/1p2bqkp/p1b5/P5P1/4P2P/5P2/6K1 b - - 2 32",
+    "setupMove": "e6d5",
+    "solution": [
+      "h8h6",
+      "g6h6",
+      "g8h8",
+      "h6g5",
+      "h8h5"
+    ],
+    "solutionSan": [
+      "Rxh6+",
+      "Kxh6",
+      "Qh8+",
+      "Kg5",
+      "Qh5#"
+    ],
+    "themes": [
+      "Atracción",
+      "Final",
+      "Línea larga",
+      "Jaque mate",
+      "Mate en 3",
+      "Clavada",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "attraction",
+      "endgame",
+      "long",
+      "mate",
+      "mateIn3",
+      "pin",
+      "sacrifice"
+    ],
+    "rating": 2157,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/6oTlF889/black#64",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h8h6",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "02Y2h",
+    "fen": "7k/8/5p2/1b2pP2/1P2K3/P2N1B1r/6r1/R3R3 b - - 1 41",
+    "setupFen": "7k/8/5p2/1b2pP2/1P2K3/P2N3r/4B1r1/R3R3 w - - 0 41",
+    "setupMove": "e2f3",
+    "solution": [
+      "b5c6",
+      "e4e3",
+      "h3f3"
+    ],
+    "solutionSan": [
+      "Bc6+",
+      "Ke3",
+      "Rxf3#"
+    ],
+    "themes": [
+      "Jaque mate",
+      "Mate en 2",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "short"
+    ],
+    "rating": 2170,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/jltOox36#81",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b5c6",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "124WN",
+    "fen": "1r2kb1r/p4ppp/bp2p3/3n4/3P4/1P4P1/P3qPBP/RNBQ1RK1 w k - 0 12",
+    "setupFen": "rN2kb1r/p4ppp/bp2p3/3n4/3P4/1P4P1/P3qPBP/RNBQ1RK1 b kq - 0 11",
+    "setupMove": "a8b8",
+    "solution": [
+      "d1e2",
+      "a6e2",
+      "f1e1"
+    ],
+    "solutionSan": [
+      "Qxe2",
+      "Bxe2",
+      "Re1"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Apertura",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "opening",
+      "short"
+    ],
+    "rating": 2171,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/8jy6bZnH/black#22",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "Queens_Indian_Defense",
+      "Queens_Indian_Defense_Fianchetto_Variation"
+    ],
+    "bestUci": "d1e2",
+    "bestEval": 466,
+    "altEval": 467,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0Tuj3",
+    "fen": "8/8/8/8/p2P4/kb4K1/8/6B1 b - - 1 74",
+    "setupFen": "8/8/8/8/p2P4/kb6/6K1/6B1 w - - 0 74",
+    "setupMove": "g2g3",
+    "solution": [
+      "b3d5",
+      "g1e3",
+      "a3b2"
+    ],
+    "solutionSan": [
+      "Bd5",
+      "Be3",
+      "Kb2"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Defensa",
+      "Final",
+      "Jugada tranquila",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "bishopEndgame",
+      "crushing",
+      "defensiveMove",
+      "endgame",
+      "quietMove",
+      "short"
+    ],
+    "rating": 2176,
+    "popularity": 91,
+    "sourceUrl": "https://lichess.org/game/B4A2hS0S#147",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b3d5",
+    "bestEval": 197,
+    "altEval": 497,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "09q1C",
+    "fen": "r2qkb1r/1pp1p1pp/p3P3/n1n5/P1pQ4/2N2b2/1P3PPP/R1B1KB1R w KQkq - 0 12",
+    "setupFen": "r2qkb1r/1pp1p1pp/p3P3/n1n5/P1pQ2b1/2N2N2/1P3PPP/R1B1KB1R b KQkq - 2 11",
+    "setupMove": "g4f3",
+    "solution": [
+      "d4c5",
+      "a5b3",
+      "c5f5"
+    ],
+    "solutionSan": [
+      "Qxc5",
+      "Nb3",
+      "Qf5"
+    ],
+    "themes": [
+      "Apertura"
+    ],
+    "themesRaw": [
+      "opening"
+    ],
+    "rating": 2177,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/bIWgkfWQ/black#22",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "Queens_Gambit_Accepted",
+      "Queens_Gambit_Accepted_Showalter_Variation"
+    ],
+    "bestUci": "d4c5",
+    "bestEval": 168,
+    "altEval": 166,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "11cxD",
+    "fen": "8/rB6/P4p2/K7/3k1p1p/8/5P1P/8 w - - 2 47",
+    "setupFen": "8/rB6/P4p2/K1k5/5p1p/8/5P1P/8 b - - 1 46",
+    "setupMove": "c5d4",
+    "solution": [
+      "a5b6",
+      "a7a6",
+      "b7a6"
+    ],
+    "solutionSan": [
+      "Kb6",
+      "Rxa6+",
+      "Bxa6"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Línea corta",
+      "Pieza atrapada"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "short",
+      "trappedPiece"
+    ],
+    "rating": 2200,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/L8T0dWcS/black#92",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "a5b6",
+    "bestEval": 246,
+    "altEval": 307,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0wsR2",
+    "fen": "8/pb2r1k1/1p4pp/5p2/2N2K2/P2P2P1/1PR1P2P/8 b - - 3 34",
+    "setupFen": "8/pb2r1k1/1p4pp/5p2/2N2K2/P1RP2P1/1P2P2P/8 w - - 2 34",
+    "setupMove": "c3c2",
+    "solution": [
+      "g6g5",
+      "f4f5",
+      "b7c8"
+    ],
+    "solutionSan": [
+      "g5+",
+      "Kxf5",
+      "Bc8#"
+    ],
+    "themes": [
+      "Final",
+      "Partida de maestros",
+      "Jaque mate",
+      "Mate en 2",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "endgame",
+      "master",
+      "mate",
+      "mateIn2",
+      "short"
+    ],
+    "rating": 2201,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/HqSIwPoP#67",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g6g5",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0ubn2",
+    "fen": "8/p4r1k/7p/3R1p2/PP2p1r1/2P1Q1Pq/5P2/3R2K1 b - - 4 36",
+    "setupFen": "8/p4r1k/7p/3R1p2/PP2pQr1/2P3Pq/5P2/3R2K1 w - - 3 36",
+    "setupMove": "f4e3",
+    "solution": [
+      "g4h4",
+      "g3h4",
+      "f7g7",
+      "e3g3",
+      "g7g3"
+    ],
+    "solutionSan": [
+      "Rh4",
+      "gxh4",
+      "Rg7+",
+      "Qg3",
+      "Rxg3+"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Línea larga",
+      "Jugada tranquila",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "long",
+      "quietMove",
+      "sacrifice"
+    ],
+    "rating": 2210,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/BEniDa08#71",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g4h4",
+    "bestEval": 315,
+    "altEval": 287,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0q2Zn",
+    "fen": "5bk1/5ppp/2N1pn2/2Pp4/Q2P4/p3P1P1/1q3PKP/7R b - - 2 20",
+    "setupFen": "5bk1/5ppp/2N1pn2/2Pp4/Q2P4/p3P1P1/1q3P1P/5K1R w - - 1 20",
+    "setupMove": "f1g2",
+    "solution": [
+      "f6g4",
+      "h1f1",
+      "g4e3",
+      "g2g1",
+      "e3f1"
+    ],
+    "solutionSan": [
+      "Ng4",
+      "Rf1",
+      "Nxe3+",
+      "Kg1",
+      "Nxf1"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Línea larga",
+      "Clavada"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "long",
+      "pin"
+    ],
+    "rating": 2211,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/GLDguy5v#39",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f6g4",
+    "bestEval": 255,
+    "altEval": 320,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0uLvD",
+    "fen": "r2k3r/pp1bn2p/4p3/1N1pb1BB/8/P7/1P5P/2R1KR2 w - - 8 24",
+    "setupFen": "r2k3r/pp1b3p/2n1p3/1N1pb1BB/8/P7/1P5P/2R1KR2 b - - 7 23",
+    "setupMove": "c6e7",
+    "solution": [
+      "f1f7",
+      "h8e8",
+      "f7h7",
+      "d7b5",
+      "h5e8"
+    ],
+    "solutionSan": [
+      "Rf7",
+      "Re8",
+      "Rxh7",
+      "Bxb5",
+      "Bxe8"
+    ],
+    "themes": [
+      "Ventaja",
+      "Ataque descubierto",
+      "Línea larga",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "advantage",
+      "discoveredAttack",
+      "long",
+      "middlegame"
+    ],
+    "rating": 2215,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/hCWVWECe/black#46",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f1f7",
+    "bestEval": 399,
+    "altEval": 341,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "03wQ4",
+    "fen": "2k1r3/7p/1p6/6Q1/4q2P/3pB3/PPrR1P2/4KR2 b - - 4 31",
+    "setupFen": "2k1r3/7p/1p6/6Q1/4q2P/3pB3/PPr2P2/3RKR2 w - - 3 31",
+    "setupMove": "d1d2",
+    "solution": [
+      "c2c1",
+      "d2d1",
+      "e4b4"
+    ],
+    "solutionSan": [
+      "Rc1+",
+      "Rd1",
+      "Qb4#"
+    ],
+    "themes": [
+      "Jaque mate",
+      "Mate en 2",
+      "Medio juego",
+      "Clavada",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "mate",
+      "mateIn2",
+      "middlegame",
+      "pin",
+      "short"
+    ],
+    "rating": 2217,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/0EuAq2U9#61",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "c2c1",
+    "bestEval": 10000,
+    "altEval": 10000,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0ALP8",
+    "fen": "8/8/6pp/1kp1pp2/4P2P/1PK2PP1/8/8 b - - 0 36",
+    "setupFen": "8/8/6pp/1kp1pp2/4P3/1PK2PPP/8/8 w - - 0 36",
+    "setupMove": "h3h4",
+    "solution": [
+      "f5e4",
+      "f3e4",
+      "h6h5",
+      "c3d3",
+      "b5b4"
+    ],
+    "solutionSan": [
+      "fxe4",
+      "fxe4",
+      "h5",
+      "Kd3",
+      "Kb4"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Línea larga",
+      "Jugada tranquila"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "long",
+      "pawnEndgame",
+      "quietMove",
+      "zugzwang"
+    ],
+    "rating": 2220,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/62aXbJvI#71",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f5e4",
+    "bestEval": 241,
+    "altEval": 241,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "03prJ",
+    "fen": "r1b3k1/pp4p1/1nn3N1/3p1r1Q/1q6/1N4P1/PP3P1P/4RK1R w - - 0 22",
+    "setupFen": "r1b2rk1/pp4p1/1nn3N1/3p1P1Q/1q6/1N4P1/PP3P1P/4RK1R b - - 2 21",
+    "setupMove": "f8f5",
+    "solution": [
+      "e1e8",
+      "f5f8",
+      "e8f8"
+    ],
+    "solutionSan": [
+      "Re8+",
+      "Rf8",
+      "Rxf8+"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Ataque al flanco de rey",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "kingsideAttack",
+      "middlegame",
+      "short"
+    ],
+    "rating": 2227,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/EK9JZrXk/black#42",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e1e8",
+    "bestEval": 575,
+    "altEval": 625,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0rChm",
+    "fen": "7R/pN1rk1p1/5bp1/2P5/3n4/PQ1p1q2/1P3P2/4RK2 b - - 4 28",
+    "setupFen": "7R/pN1rk1p1/5bp1/2P5/3n4/PQ1p1q2/1P3P2/1R3K2 w - - 3 28",
+    "setupMove": "b1e1",
+    "solution": [
+      "f3e2",
+      "e1e2",
+      "d3e2",
+      "f1e1",
+      "d4b3"
+    ],
+    "solutionSan": [
+      "Qe2+",
+      "Rxe2+",
+      "dxe2+",
+      "Ke1",
+      "Nxb3"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Ventaja",
+      "Línea larga",
+      "Medio juego",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "advantage",
+      "long",
+      "middlegame",
+      "sacrifice"
+    ],
+    "rating": 2229,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/3TsbJ6HD#55",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f3e2",
+    "bestEval": 502,
+    "altEval": 486,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0Omuk",
+    "fen": "2kn1b1r/1bp2p2/1B3p2/7p/2B5/5N2/PPQ2PqP/2K4R w - - 0 20",
+    "setupFen": "2kn1b1r/1bp2p2/1B3p2/7p/2B3q1/5N2/PPQ2PPP/2K4R b - - 0 19",
+    "setupMove": "g4g2",
+    "solution": [
+      "c4f1",
+      "g2f1",
+      "h1f1"
+    ],
+    "solutionSan": [
+      "Bf1",
+      "Qxf1+",
+      "Rxf1"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Partida de maestros",
+      "Medio juego",
+      "Clavada",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "master",
+      "middlegame",
+      "pin",
+      "short"
+    ],
+    "rating": 2232,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/F3G1X0tm/black#38",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "c4f1",
+    "bestEval": 539,
+    "altEval": 500,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0rGip",
+    "fen": "8/8/6R1/8/5p1P/4k3/r7/5K2 b - - 0 53",
+    "setupFen": "8/8/6R1/8/5p2/4k2P/r7/5K2 w - - 0 53",
+    "setupMove": "h3h4",
+    "solution": [
+      "a2a1",
+      "f1g2",
+      "f4f3",
+      "g2h2",
+      "f3f2"
+    ],
+    "solutionSan": [
+      "Ra1+",
+      "Kg2",
+      "f3+",
+      "Kh2",
+      "f2"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Golpe decisivo",
+      "Final",
+      "Rey expuesto",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "crushing",
+      "endgame",
+      "exposedKing",
+      "long",
+      "rookEndgame"
+    ],
+    "rating": 2232,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/kUtedHgR#105",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "a2a1",
+    "bestEval": 414,
+    "altEval": 414,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0eOK9",
+    "fen": "r6k/q4p1p/3R1NPP/4p2p/4PP2/8/1Pr1K3/6Q1 w - - 1 33",
+    "setupFen": "r1r4k/q4p1p/3R1NPP/4p2p/4PP2/8/1P2K3/6Q1 b - - 0 32",
+    "setupMove": "c8c2",
+    "solution": [
+      "e2d3",
+      "a7g1",
+      "g6g7",
+      "g1g7",
+      "h6g7"
+    ],
+    "solutionSan": [
+      "Kd3",
+      "Qxg1",
+      "g7+",
+      "Qxg7",
+      "hxg7+"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Ventaja",
+      "Defensa",
+      "Final",
+      "Línea larga",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "advantage",
+      "defensiveMove",
+      "endgame",
+      "long",
+      "sacrifice"
+    ],
+    "rating": 2238,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/3WDDb8oN/black#64",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e2d3",
+    "bestEval": 520,
+    "altEval": 347,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0LcRC",
+    "fen": "8/3qp1k1/pp3p2/3Q1Pp1/2P5/1P6/P5P1/6K1 b - - 2 33",
+    "setupFen": "8/3qp1k1/pp3p2/5Pp1/2P1Q3/1P6/P5P1/6K1 w - - 1 33",
+    "setupMove": "e4d5",
+    "solution": [
+      "d7d5",
+      "c4d5",
+      "g5g4",
+      "g1f2",
+      "g7h6"
+    ],
+    "solutionSan": [
+      "Qxd5",
+      "cxd5",
+      "g4",
+      "Kf2",
+      "Kh6"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Defensa",
+      "Final",
+      "Línea larga",
+      "Jugada tranquila"
+    ],
+    "themesRaw": [
+      "crushing",
+      "defensiveMove",
+      "endgame",
+      "long",
+      "queenEndgame",
+      "quietMove"
+    ],
+    "rating": 2239,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/IysNrRh1#65",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "d7d5",
+    "bestEval": 135,
+    "altEval": 202,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "alternativa"
+  },
+  {
+    "id": "0Didw",
+    "fen": "8/8/8/3k3p/4pPP1/pP2K3/P7/8 b - - 0 50",
+    "setupFen": "8/8/8/3k3p/4pPp1/pP2K2P/P7/8 w - - 0 50",
+    "setupMove": "h3g4",
+    "solution": [
+      "h5h4",
+      "g4g5",
+      "h4h3",
+      "g5g6",
+      "d5e6"
+    ],
+    "solutionSan": [
+      "h4",
+      "g5",
+      "h3",
+      "g6",
+      "Ke6"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Defensa",
+      "Final",
+      "Línea larga",
+      "Jugada tranquila"
+    ],
+    "themesRaw": [
+      "crushing",
+      "defensiveMove",
+      "endgame",
+      "long",
+      "pawnEndgame",
+      "quietMove"
+    ],
+    "rating": 2242,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/Tefe3V0h#99",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h5h4",
+    "bestEval": 87,
+    "altEval": 649,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "alternativa"
+  },
+  {
+    "id": "0xyKa",
+    "fen": "5r1k/pp3r1n/2p4Q/4pP2/n2pP2P/P2P1b1B/1qP4K/2R3R1 w - - 2 34",
+    "setupFen": "5r1k/pp1r3n/2p4Q/4pP2/n2pP2P/P2P1b1B/1qP4K/2R3R1 b - - 1 33",
+    "setupMove": "d7f7",
+    "solution": [
+      "f5f6",
+      "f3g4",
+      "g1g4",
+      "b2c1",
+      "h6c1"
+    ],
+    "solutionSan": [
+      "f6",
+      "Bg4",
+      "Rxg4",
+      "Qxc1",
+      "Qxc1"
+    ],
+    "themes": [
+      "Ventaja",
+      "Línea larga",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "advantage",
+      "long",
+      "middlegame"
+    ],
+    "rating": 2244,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/B3RSFFNs/black#66",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f5f6",
+    "bestEval": 351,
+    "altEval": 360,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0cFM6",
+    "fen": "6k1/6p1/4pnQB/3pN3/3P4/P3n2P/5qPK/8 b - - 0 30",
+    "setupFen": "6k1/6p1/4pnQp/3pN3/3P1B2/P3n2P/5qPK/8 w - - 2 30",
+    "setupMove": "f4h6",
+    "solution": [
+      "f6g4",
+      "g6g4",
+      "e3g4"
+    ],
+    "solutionSan": [
+      "Nfg4+",
+      "Qxg4",
+      "Nxg4+"
+    ],
+    "themes": [
+      "Ventaja",
+      "Final",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "advantage",
+      "endgame",
+      "short"
+    ],
+    "rating": 2245,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/bMchgKO6#59",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f6g4",
+    "bestEval": 510,
+    "altEval": 510,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0uRnt",
+    "fen": "1r6/p5pk/3Nrq2/3Qpp2/1P4n1/2P3P1/P4PP1/3RR1K1 b - - 0 29",
+    "setupFen": "1r6/p5pk/3Nrq2/3Qpp2/6n1/2P3P1/PP3PP1/3RR1K1 w - - 6 29",
+    "setupMove": "b2b4",
+    "solution": [
+      "b8d8",
+      "d6e4",
+      "d8d5",
+      "e4f6",
+      "g4f6"
+    ],
+    "solutionSan": [
+      "Rd8",
+      "Ne4",
+      "Rxd5",
+      "Nxf6+",
+      "Nxf6"
+    ],
+    "themes": [
+      "Ventaja",
+      "Línea larga",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "advantage",
+      "long",
+      "middlegame"
+    ],
+    "rating": 2245,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/Ue897Qil#57",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b8d8",
+    "bestEval": 254,
+    "altEval": 254,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0oSxA",
+    "fen": "1Rb3k1/3p1p2/3P3p/2p3p1/2B1q3/1Q3PPP/4r1K1/8 w - - 1 34",
+    "setupFen": "1Rb3k1/3p1p2/3P3p/2p3p1/2B1q3/1Q3PPP/6K1/4r3 b - - 0 33",
+    "setupMove": "e1e2",
+    "solution": [
+      "g2f1",
+      "e2e1",
+      "f1f2"
+    ],
+    "solutionSan": [
+      "Kf1",
+      "Re1+",
+      "Kf2"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Defensa",
+      "Final",
+      "Clavada",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "defensiveMove",
+      "endgame",
+      "pin",
+      "short"
+    ],
+    "rating": 2246,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/5rsHYMZI/black#66",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g2f1",
+    "bestEval": 323,
+    "altEval": 318,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0Bnat",
+    "fen": "6k1/p7/1p1p3p/1p2p3/1P3rqp/2PPQbP1/P4PRK/6R1 b - - 1 27",
+    "setupFen": "6k1/p7/1p1p3p/1p2p3/1P3rqp/2PPQbP1/P4PRK/R7 w - - 0 27",
+    "setupMove": "a1g1",
+    "solution": [
+      "h4h3",
+      "g3f4",
+      "h3g2",
+      "e3f3",
+      "g4f3"
+    ],
+    "solutionSan": [
+      "h3",
+      "gxf4",
+      "hxg2",
+      "Qxf3",
+      "Qxf3"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Golpe decisivo",
+      "Final",
+      "Línea larga",
+      "Pieza atrapada"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "crushing",
+      "endgame",
+      "long",
+      "trappedPiece"
+    ],
+    "rating": 2250,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/05NF2rH2#53",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h4h3",
+    "bestEval": 557,
+    "altEval": 567,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "08FYT",
+    "fen": "1B6/8/8/1p1k4/5K2/8/2n3P1/8 b - - 1 53",
+    "setupFen": "1B6/8/8/1p1k4/6K1/8/2n3P1/8 w - - 0 53",
+    "setupMove": "g4f4",
+    "solution": [
+      "b5b4",
+      "b8e5",
+      "c2d4",
+      "f4e3",
+      "d5e5"
+    ],
+    "solutionSan": [
+      "b4",
+      "Be5",
+      "Nd4",
+      "Ke3",
+      "Kxe5"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Línea larga",
+      "Jugada tranquila"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "long",
+      "quietMove"
+    ],
+    "rating": 2255,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/FPMYMENf#105",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b5b4",
+    "bestEval": 525,
+    "altEval": 403,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0xwVa",
+    "fen": "5rk1/4q2p/8/2Pp2p1/3Pn1Q1/p5N1/P6P/3R2K1 b - - 2 34",
+    "setupFen": "5rk1/4q2p/8/2Pp2p1/3Pn3/p4QN1/P6P/3R2K1 w - - 1 34",
+    "setupMove": "f3g4",
+    "solution": [
+      "e4f2",
+      "g3f5",
+      "f8f5",
+      "g4f5",
+      "f2d1"
+    ],
+    "solutionSan": [
+      "Nf2",
+      "Nf5",
+      "Rxf5",
+      "Qxf5",
+      "Nxd1"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Horquilla",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "fork",
+      "long"
+    ],
+    "rating": 2256,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/FaSHMP8D#67",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e4f2",
+    "bestEval": 347,
+    "altEval": 344,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0GDVc",
+    "fen": "8/8/r7/4K1p1/4P2k/8/8/6R1 w - - 2 52",
+    "setupFen": "8/8/r7/4K1p1/4P1k1/8/8/6R1 b - - 1 51",
+    "setupMove": "g4h4",
+    "solution": [
+      "e5f5",
+      "a6a8",
+      "g1g4",
+      "h4h3",
+      "g4g5"
+    ],
+    "solutionSan": [
+      "Kf5",
+      "Ra8",
+      "Rg4+",
+      "Kh3",
+      "Rxg5"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Desviación",
+      "Final",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "crushing",
+      "deflection",
+      "endgame",
+      "long",
+      "rookEndgame"
+    ],
+    "rating": 2261,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/GPTcYDWU/black#102",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e5f5",
+    "bestEval": 233,
+    "altEval": 224,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0f1iL",
+    "fen": "r3kb1r/pp2pppp/1qn2n2/3NN2b/3P4/1Q2P3/PP3PPP/R1B1KB1R b KQkq - 0 9",
+    "setupFen": "r3kb1r/pp2pppp/1qn2n2/3pN2b/3P4/1QN1P3/PP3PPP/R1B1KB1R w KQkq - 1 9",
+    "setupMove": "c3d5",
+    "solution": [
+      "b6b3",
+      "d5c7",
+      "e8d8",
+      "a2b3",
+      "d8c7"
+    ],
+    "solutionSan": [
+      "Qxb3",
+      "Nc7+",
+      "Kd8",
+      "axb3",
+      "Kxc7"
+    ],
+    "themes": [
+      "Ventaja",
+      "Línea larga",
+      "Apertura"
+    ],
+    "themesRaw": [
+      "advantage",
+      "long",
+      "opening"
+    ],
+    "rating": 2262,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/nVdLxsJl#17",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "Slav_Defense",
+      "Slav_Defense_Three_Knights_Variation"
+    ],
+    "bestUci": "b6b3",
+    "bestEval": 319,
+    "altEval": 307,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0DguO",
+    "fen": "r4r1k/p1p3p1/1p4q1/4P1bp/2BP1nn1/2P3NP/PP3BP1/R3QRK1 b - - 0 21",
+    "setupFen": "r4r1k/p1p3p1/1p4q1/4P1bp/2BP1nn1/2P3N1/PP3BPP/R3QRK1 w - - 0 21",
+    "setupMove": "h2h3",
+    "solution": [
+      "g4f2",
+      "f1f2",
+      "g5h4"
+    ],
+    "solutionSan": [
+      "Nxf2",
+      "Rxf2",
+      "Bh4"
+    ],
+    "themes": [
+      "Ventaja",
+      "Partida de maestros",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "advantage",
+      "master",
+      "middlegame",
+      "short"
+    ],
+    "rating": 2266,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/Y1vQDbBv#41",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g4f2",
+    "bestEval": 227,
+    "altEval": 207,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0CKVP",
+    "fen": "8/6p1/4pk2/8/P4p2/4N1p1/3K4/8 w - - 0 53",
+    "setupFen": "8/6p1/4pk2/5p2/P7/4N1p1/3K4/8 b - - 1 52",
+    "setupMove": "f5f4",
+    "solution": [
+      "a4a5",
+      "f4f3",
+      "d2e1",
+      "f6e5",
+      "a5a6"
+    ],
+    "solutionSan": [
+      "a5",
+      "f3",
+      "Ke1",
+      "Ke5",
+      "a6"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Línea larga",
+      "Jugada tranquila"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "knightEndgame",
+      "long",
+      "quietMove"
+    ],
+    "rating": 2266,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/ofwAgi1u/black#104",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "a4a5",
+    "bestEval": 69,
+    "altEval": 474,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "alternativa"
+  },
+  {
+    "id": "0TqEE",
+    "fen": "2k2b1r/pppr1R1p/2np4/1N1QqNp1/4P3/8/PP4PP/2KR4 w - - 10 24",
+    "setupFen": "2kr1b1r/ppp2R1p/2np4/1N1QqNp1/4P3/8/PP4PP/2KR4 b - - 9 23",
+    "setupMove": "d8d7",
+    "solution": [
+      "b5a7",
+      "c6a7",
+      "d5e5"
+    ],
+    "solutionSan": [
+      "Nxa7+",
+      "Nxa7",
+      "Qxe5"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Desviación",
+      "Medio juego",
+      "Ataque al flanco de dama",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "deflection",
+      "middlegame",
+      "queensideAttack",
+      "short"
+    ],
+    "rating": 2268,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/pvf86kWa/black#46",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b5a7",
+    "bestEval": 667,
+    "altEval": 665,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "10FxS",
+    "fen": "3r2k1/pQ3pp1/4n3/1B6/3PP2p/2P2q1P/P4PR1/5R1K b - - 8 31",
+    "setupFen": "3r2k1/pQ3pp1/4n3/1B6/3PP2p/2P2q1P/P4P2/5RRK w - - 7 31",
+    "setupMove": "g1g2",
+    "solution": [
+      "e6f4",
+      "f1g1",
+      "f3h3",
+      "g2h2",
+      "h3f3"
+    ],
+    "solutionSan": [
+      "Nf4",
+      "Rg1",
+      "Qxh3+",
+      "Rh2",
+      "Qf3+"
+    ],
+    "themes": [
+      "Ventaja",
+      "Rey expuesto",
+      "Línea larga",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "advantage",
+      "exposedKing",
+      "long",
+      "middlegame"
+    ],
+    "rating": 2268,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/Y6xsIJhd#61",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e6f4",
+    "bestEval": 188,
+    "altEval": 395,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0COde",
+    "fen": "8/3r4/2K3p1/5k1p/5R1P/8/6P1/8 b - - 3 63",
+    "setupFen": "8/3r4/2K3p1/5k1p/4R2P/8/6P1/8 w - - 2 63",
+    "setupMove": "e4f4",
+    "solution": [
+      "f5f4",
+      "c6d7",
+      "f4g3",
+      "d7e7",
+      "g3g2"
+    ],
+    "solutionSan": [
+      "Kxf4",
+      "Kxd7",
+      "Kg3",
+      "Ke7",
+      "Kxg2"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "long",
+      "rookEndgame"
+    ],
+    "rating": 2269,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/XTy18o70#125",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f5f4",
+    "bestEval": 492,
+    "altEval": 606,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0HcpH",
+    "fen": "5rk1/pp4p1/2p3Qp/8/1q6/1P6/r3RPPP/4R1K1 w - - 0 29",
+    "setupFen": "5rk1/pp4p1/2p3Qp/8/1q6/1P6/P2rRPPP/4R1K1 b - - 7 28",
+    "setupMove": "d2a2",
+    "solution": [
+      "g6e6",
+      "g8h7",
+      "e2a2"
+    ],
+    "solutionSan": [
+      "Qe6+",
+      "Kh7",
+      "Rxa2"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Jugada intermedia",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "intermezzo",
+      "short"
+    ],
+    "rating": 2269,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/BZp7TjXG/black#56",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g6e6",
+    "bestEval": 487,
+    "altEval": 527,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0LNXg",
+    "fen": "7k/1p6/1p4p1/1Pp2pP1/2P2P1P/7K/8/8 w - - 17 75",
+    "setupFen": "8/1p5k/1p4p1/1Pp2pP1/2P2P1P/7K/8/8 b - - 16 74",
+    "setupMove": "h7h8",
+    "solution": [
+      "h4h5",
+      "h8h7",
+      "h5g6",
+      "h7g7",
+      "h3g3"
+    ],
+    "solutionSan": [
+      "h5",
+      "Kh7",
+      "hxg6+",
+      "Kg7",
+      "Kg3"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Defensa",
+      "Final",
+      "Rey expuesto",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "crushing",
+      "defensiveMove",
+      "endgame",
+      "exposedKing",
+      "long",
+      "pawnEndgame"
+    ],
+    "rating": 2269,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/HKSBQeMN/black#148",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h4h5",
+    "bestEval": 212,
+    "altEval": 1074,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0jjLs",
+    "fen": "6k1/p7/4P3/5K2/8/3R4/4r3/8 w - - 1 56",
+    "setupFen": "6k1/p7/4P3/5K2/8/3R4/r7/8 b - - 0 55",
+    "setupMove": "a2e2",
+    "solution": [
+      "f5f6",
+      "e2f2",
+      "f6e7"
+    ],
+    "solutionSan": [
+      "Kf6",
+      "Rf2+",
+      "Ke7"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Defensa",
+      "Final",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "defensiveMove",
+      "endgame",
+      "rookEndgame",
+      "short"
+    ],
+    "rating": 2270,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/GBoKwH7u/black#110",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f5f6",
+    "bestEval": 364,
+    "altEval": 364,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0Pcll",
+    "fen": "1r3rk1/1b4p1/p5qp/8/2P2P2/3BQ2P/PP1B1Rn1/R5K1 b - - 1 24",
+    "setupFen": "1r3rk1/1b4p1/p5qp/8/2P2P2/4Q2P/PP1BBRn1/R5K1 w - - 0 24",
+    "setupMove": "e2d3",
+    "solution": [
+      "g6c6",
+      "d3e4",
+      "c6e4",
+      "e3e4",
+      "b7e4"
+    ],
+    "solutionSan": [
+      "Qc6",
+      "Be4",
+      "Qxe4",
+      "Qxe4",
+      "Bxe4"
+    ],
+    "themes": [
+      "Ventaja",
+      "Línea larga",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "advantage",
+      "long",
+      "middlegame"
+    ],
+    "rating": 2270,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/fISgILQP#47",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g6c6",
+    "bestEval": 334,
+    "altEval": 426,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "05svp",
+    "fen": "8/R7/2p2Pk1/2Pp2P1/3Pp2K/p4r2/8/8 w - - 6 48",
+    "setupFen": "8/R7/2p2P2/2Pp1kP1/3Pp2K/p4r2/8/8 b - - 5 47",
+    "setupMove": "f5g6",
+    "solution": [
+      "h4g4",
+      "f3f6",
+      "g5f6"
+    ],
+    "solutionSan": [
+      "Kg4",
+      "Rxf6",
+      "gxf6"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "rookEndgame",
+      "short"
+    ],
+    "rating": 2273,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/ZCmjJBM5/black#94",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h4g4",
+    "bestEval": 615,
+    "altEval": 599,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0ZlMw",
+    "fen": "r2q2k1/1Rb3pp/2p1pn2/2Q1N3/2N1P3/3P3P/5PP1/6K1 b - - 0 25",
+    "setupFen": "r2q2k1/QRb3pp/2p1pn2/2p1N3/2N1P3/3P3P/5PP1/6K1 w - - 1 25",
+    "setupMove": "a7c5",
+    "solution": [
+      "a8a1",
+      "g1h2",
+      "f6g4",
+      "h2g3",
+      "g4e5"
+    ],
+    "solutionSan": [
+      "Ra1+",
+      "Kh2",
+      "Ng4+",
+      "Kg3",
+      "Nxe5"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Línea larga",
+      "Medio juego",
+      "Clavada"
+    ],
+    "themesRaw": [
+      "crushing",
+      "long",
+      "middlegame",
+      "pin"
+    ],
+    "rating": 2274,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/snIljl4Z#49",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "a8a1",
+    "bestEval": 213,
+    "altEval": 378,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0sz6L",
+    "fen": "6k1/7p/8/2p2p2/1P1b1Q2/3P1KPq/6N1/8 b - - 0 45",
+    "setupFen": "6k1/7p/8/2p2p2/3b1Q2/1P1P1KPq/6N1/8 w - - 0 45",
+    "setupMove": "b3b4",
+    "solution": [
+      "h3h5",
+      "g3g4",
+      "h5h3",
+      "f3e2",
+      "h3g2"
+    ],
+    "solutionSan": [
+      "Qh5+",
+      "g4",
+      "Qh3+",
+      "Ke2",
+      "Qxg2+"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Desviación",
+      "Final",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "crushing",
+      "deflection",
+      "endgame",
+      "long"
+    ],
+    "rating": 2274,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/4jdDyL6y#89",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "h3h5",
+    "bestEval": 549,
+    "altEval": 549,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0Ra0S",
+    "fen": "8/8/p1p1p3/P1P1Pk2/3P1P2/1p6/3K4/8 b - - 1 45",
+    "setupFen": "8/8/p1p1p3/P1P1Pk2/3P1P2/1p2K3/8/8 w - - 0 45",
+    "setupMove": "e3d2",
+    "solution": [
+      "f5e4",
+      "d2c3",
+      "b3b2",
+      "c3b2",
+      "e4d4"
+    ],
+    "solutionSan": [
+      "Ke4",
+      "Kc3",
+      "b2",
+      "Kxb2",
+      "Kxd4"
+    ],
+    "themes": [
+      "Peón avanzado",
+      "Golpe decisivo",
+      "Desviación",
+      "Final",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "advancedPawn",
+      "crushing",
+      "deflection",
+      "endgame",
+      "long",
+      "pawnEndgame"
+    ],
+    "rating": 2276,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/Bi8disNv#89",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f5e4",
+    "bestEval": 465,
+    "altEval": 467,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0y63Q",
+    "fen": "1q3r2/p5kp/2p3p1/2P1b3/2Q1p3/2B1P3/Pr3PPP/1R1R2K1 b - - 5 21",
+    "setupFen": "1q3r2/p5kp/2p3p1/2P1b3/2Q1p3/4P3/Pr1B1PPP/1R1R2K1 w - - 4 21",
+    "setupMove": "d2c3",
+    "solution": [
+      "b2b1",
+      "c3e5",
+      "g7h6",
+      "d1b1",
+      "b8b1"
+    ],
+    "solutionSan": [
+      "Rxb1",
+      "Bxe5+",
+      "Kh6",
+      "Rxb1",
+      "Qxb1+"
+    ],
+    "themes": [
+      "Ventaja",
+      "Línea larga",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "advantage",
+      "long",
+      "middlegame"
+    ],
+    "rating": 2278,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/W6fhOeut#41",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b2b1",
+    "bestEval": 381,
+    "altEval": 379,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0ezEq",
+    "fen": "r4rk1/2qbbppp/4pP2/p1npP3/3B2PP/2p1Q3/PPP3B1/2KR3R w - - 0 19",
+    "setupFen": "r4rk1/2qbbppp/4pP2/p1npP3/1p1B2PP/2N1Q3/PPP3B1/2KR3R b - - 0 18",
+    "setupMove": "b4c3",
+    "solution": [
+      "e3g5",
+      "e7f6",
+      "e5f6"
+    ],
+    "solutionSan": [
+      "Qg5",
+      "Bxf6",
+      "exf6"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Partida de maestros",
+      "Medio juego",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "master",
+      "middlegame",
+      "short"
+    ],
+    "rating": 2281,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/Ed8AoS5u/black#36",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "French_Defense",
+      "French_Defense_Steinitz_Variation"
+    ],
+    "bestUci": "e3g5",
+    "bestEval": 412,
+    "altEval": 481,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "10PFK",
+    "fen": "3r2k1/2RPbpp1/7p/p2qNQ2/8/8/5P1P/6K1 w - - 5 34",
+    "setupFen": "3r2k1/2RP1pp1/7p/p2qNQ2/1b6/8/5P1P/6K1 b - - 4 33",
+    "setupMove": "b4e7",
+    "solution": [
+      "e5c6",
+      "d5f5",
+      "c6e7",
+      "g8h7",
+      "e7f5"
+    ],
+    "solutionSan": [
+      "Nc6",
+      "Qxf5",
+      "Nxe7+",
+      "Kh7",
+      "Nxf5"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Horquilla",
+      "Línea larga",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "fork",
+      "long",
+      "sacrifice"
+    ],
+    "rating": 2286,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/PoiA8aQO/black#66",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "e5c6",
+    "bestEval": 371,
+    "altEval": 370,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0qQAP",
+    "fen": "6k1/pp3pp1/1qp1pn1p/4Qb2/7r/P2P1B1P/1PP2PPK/1R2R3 b - - 9 25",
+    "setupFen": "6k1/pp3pp1/1qp1pn1p/4Qb2/7r/P2P1B1P/1PP2PP1/1R2R1K1 w - - 8 25",
+    "setupMove": "g1h2",
+    "solution": [
+      "b6f2",
+      "e5g3",
+      "h4h3",
+      "g3h3",
+      "f5h3"
+    ],
+    "solutionSan": [
+      "Qxf2",
+      "Qg3",
+      "Rxh3+",
+      "Qxh3",
+      "Bxh3"
+    ],
+    "themes": [
+      "Ventaja",
+      "Línea larga",
+      "Medio juego",
+      "Clavada"
+    ],
+    "themesRaw": [
+      "advantage",
+      "long",
+      "middlegame",
+      "pin"
+    ],
+    "rating": 2288,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/H3zwPYTS#49",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "b6f2",
+    "bestEval": 630,
+    "altEval": 547,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0IHX0",
+    "fen": "6k1/7p/5r2/2B5/pP3K2/P6P/6P1/8 w - - 2 41",
+    "setupFen": "6k1/7p/2r5/2B5/pP3K2/P6P/6P1/8 b - - 1 40",
+    "setupMove": "c6f6",
+    "solution": [
+      "f4e5",
+      "g8f7",
+      "b4b5",
+      "f6g6",
+      "b5b6"
+    ],
+    "solutionSan": [
+      "Ke5",
+      "Kf7",
+      "b5",
+      "Rg6",
+      "b6"
+    ],
+    "themes": [
+      "Final"
+    ],
+    "themesRaw": [
+      "endgame"
+    ],
+    "rating": 2289,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/hz7Gw9zc/black#80",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f4e5",
+    "bestEval": 285,
+    "altEval": 287,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0rlfe",
+    "fen": "r1b1B2k/pp2q2p/2pbn2P/3p1P2/8/2p1P2P/PP4Q1/R4RK1 w - - 0 22",
+    "setupFen": "r1b1B2k/pp2q2p/2pbn2P/3p1P2/3p4/2N1P2P/PP4Q1/R4RK1 b - - 0 21",
+    "setupMove": "d4c3",
+    "solution": [
+      "f5e6",
+      "c8e6",
+      "f1f7",
+      "e7f8",
+      "f7f8"
+    ],
+    "solutionSan": [
+      "fxe6",
+      "Bxe6",
+      "Rf7",
+      "Qf8",
+      "Rxf8+"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Ataque al flanco de rey",
+      "Línea larga",
+      "Medio juego"
+    ],
+    "themesRaw": [
+      "clearance",
+      "crushing",
+      "kingsideAttack",
+      "long",
+      "middlegame"
+    ],
+    "rating": 2289,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/Bj4a2HKO/black#42",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "f5e6",
+    "bestEval": 334,
+    "altEval": 332,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0tdiC",
+    "fen": "1r3k2/5Pp1/2p4p/q1p2P1P/P3P3/1Bb5/2Q5/2KR4 b - - 3 34",
+    "setupFen": "1r3k2/5Pp1/2p4p/q1p2P1P/P1B1P3/2b5/2Q5/2KR4 w - - 2 34",
+    "setupMove": "c4b3",
+    "solution": [
+      "a5b4",
+      "d1d3",
+      "b4a3",
+      "c1d1",
+      "b8b3"
+    ],
+    "solutionSan": [
+      "Qb4",
+      "Rd3",
+      "Qa3+",
+      "Kd1",
+      "Rxb3"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Ataque descubierto",
+      "Final",
+      "Rey expuesto",
+      "Línea larga"
+    ],
+    "themesRaw": [
+      "crushing",
+      "discoveredAttack",
+      "endgame",
+      "exposedKing",
+      "long"
+    ],
+    "rating": 2290,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/yp88i5jJ#67",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "a5b4",
+    "bestEval": 359,
+    "altEval": 358,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0xa8C",
+    "fen": "8/8/4p3/3pP3/3k1K2/8/8/N7 b - - 1 59",
+    "setupFen": "8/8/4p3/3pP3/3k4/6K1/8/N7 w - - 0 59",
+    "setupMove": "g3f4",
+    "solution": [
+      "d4c3",
+      "f4g4",
+      "c3b2"
+    ],
+    "solutionSan": [
+      "Kc3",
+      "Kg4",
+      "Kb2"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Final",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "endgame",
+      "knightEndgame",
+      "short"
+    ],
+    "rating": 2291,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/CrU3nOsk#117",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "d4c3",
+    "bestEval": 332,
+    "altEval": 369,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "0EaPE",
+    "fen": "2rqk2r/p2R1ppp/1p2p3/2b1N3/2Q2B2/8/PP3PPP/2K4R b k - 0 15",
+    "setupFen": "2rqk2r/p2n1ppp/1p2p3/2b1N3/2Q2B2/8/PP3PPP/2KR3R w k - 2 15",
+    "setupMove": "d1d7",
+    "solution": [
+      "d8d7",
+      "e5d7",
+      "c5e3",
+      "f4e3",
+      "c8c4"
+    ],
+    "solutionSan": [
+      "Qxd7",
+      "Nxd7",
+      "Be3+",
+      "Bxe3",
+      "Rxc4+"
+    ],
+    "themes": [
+      "Ventaja",
+      "Ataque descubierto",
+      "Línea larga",
+      "Medio juego",
+      "Clavada",
+      "Ataque al flanco de dama",
+      "Sacrificio"
+    ],
+    "themesRaw": [
+      "advantage",
+      "discoveredAttack",
+      "long",
+      "middlegame",
+      "pin",
+      "queensideAttack",
+      "sacrifice"
+    ],
+    "rating": 2292,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/G2vafKIU#29",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [
+      "English_Defense",
+      "English_Defense_Other_variations"
+    ],
+    "bestUci": "d8d7",
+    "bestEval": 279,
+    "altEval": 340,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "ventaja"
+  },
+  {
+    "id": "12kUF",
+    "fen": "8/6pp/7P/p5P1/2k1K3/Pp6/1P6/8 b - - 0 41",
+    "setupFen": "8/6pp/8/p5PP/2k1K3/Pp6/1P6/8 w - - 0 41",
+    "setupMove": "h5h6",
+    "solution": [
+      "g7h6",
+      "g5h6",
+      "a5a4"
+    ],
+    "solutionSan": [
+      "gxh6",
+      "gxh6",
+      "a4"
+    ],
+    "themes": [
+      "Golpe decisivo",
+      "Defensa",
+      "Final",
+      "Línea corta"
+    ],
+    "themesRaw": [
+      "crushing",
+      "defensiveMove",
+      "endgame",
+      "pawnEndgame",
+      "short",
+      "zugzwang"
+    ],
+    "rating": 2293,
+    "popularity": 100,
+    "sourceUrl": "https://lichess.org/game/PaVwn3pw#81",
+    "source": "Lichess Puzzle Database",
+    "license": "CC0-1.0",
+    "openingTags": [],
+    "bestUci": "g7h6",
+    "bestEval": 111,
+    "altEval": 316,
+    "engineDepth": 12,
+    "validated": true,
+    "validationReason": "alternativa"
+  }
+]
